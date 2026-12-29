@@ -30,9 +30,13 @@ Exactitude sur 2 000 trajectoires simulées :
 | Bruit varié | Forêt, variables expertes | 99,2 % | 99,1 % |
 | Bruit varié | Réseau, signal brut | 99,8 % | 99,2 % |
 
-**Ce que j'en retiens :** le réseau résiste bien mieux à une dégradation **imprévue** du signal. Mais si l'on dispose d'exemples dégradés à l'apprentissage, une forêt fait presque aussi bien, pour moins de complexité. Avant de proposer un réseau à un client, je vérifierais donc d'abord la variété de ses données.
+**Ce que j'en retiens :** le réseau résiste bien mieux à une dégradation **imprévue** du signal. Mais si l'on dispose d'exemples dégradés à l'apprentissage, une forêt fait presque aussi bien, pour moins de complexité.
+
+Cette égalité s'arrête au bruit déjà vu. Avec un bruit x 2, au-delà de l'apprentissage, le réseau reste à 96,9 % quand la forêt experte tombe à 84,4 % (1 000 trajectoires, bruit varié). Avant de proposer un réseau à un client, je vérifierais donc la variété de ses données et le risque de dégradation imprévue.
 
 Avec le réseau appris sur bruit varié, 97 % des trajectoires en mer normale et 93 % en signal dégradé dépassent le seuil de confiance ; plus de 99 % d'entre elles sont bien classées.
+
+**Démarche complète, avec graphiques :** [notebook pas à pas](../notebooks/03_dl_trajectoires.ipynb).
 
 ## Lancer
 

@@ -33,6 +33,8 @@ Moyenne sur 8 tirages de données synthétiques :
 
 **Ce que j'en retiens :** l'essentiel du gain vient du passage au modèle (29 → 55). Le boosting ajoute environ 6 signatures en moyenne, mais il fait jeu égal ou presque sur 2 tirages sur 8. Un premier essai, sur un seul tirage, donnait 50 aux deux modèles et aurait fait conclure que le boosting ne servait à rien.
 
+**Démarche complète, avec graphiques :** [notebook pas à pas](../notebooks/02_ml_prospects.ipynb).
+
 ## Lancer
 
 ```bash

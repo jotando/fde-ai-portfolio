@@ -27,6 +27,10 @@ Les consignes ont été réglées sur 3 avis, puis évaluées sur 7 autres. L'un
 
 **Ce que j'en retiens :** pour une lecture bien cadrée, un petit modèle local suffit. Un document confidentiel peut donc rester dans l'entreprise, au prix du temps de calcul.
 
+**Et si le modèle décidait seul ?** Sur le même lot de test, avec DeepSeek, une demande directe sans critères obtient 4 décisions justes sur 7. Avec tous les critères dans la consigne, elle en obtient 7, autant que cette solution. Séparer lecture et décision n'améliore donc pas le score ici : cela apporte des preuves, des contrôles et des critères modifiables sans réécrire la consigne.
+
+**Démarche complète :** [notebook pas à pas](../notebooks/04_genai_appels_offres.ipynb).
+
 ## Lancer
 
 ```bash
