@@ -1,0 +1,25 @@
+[project]
+name = "fde-ai-portfolio"
+version = "0.1.0"
+description = "Cinq cas métier, cinq familles d'IA : des règles écrites aux agents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.1", "pandas>=2.2", "scikit-learn>=1.6", "torch>=2.6"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
