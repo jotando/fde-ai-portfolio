@@ -14,11 +14,19 @@ Ce dépôt le montre sur cinq cas courts, exécutables et mesurés.
 | [4](p04_genai_appels_offres/) | IA générative | Lire un appel d'offres et préparer le go / no-go | Commerce | Spatial et maritime (type CLS) |
 | [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie (type EDF) |
 
+## Voir la démarche pas à pas
+
+Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené aux programmes. GitHub les affiche avec leurs résultats, sans rien installer.
+
+- [Machine learning : quels prospects appeler ?](notebooks/02_ml_prospects.ipynb)
+- [Deep learning : quand un réseau se justifie-t-il ?](notebooks/03_dl_trajectoires.ipynb)
+- [IA générative : que faut-il ajouter à un LLM pour s'y fier ?](notebooks/04_genai_appels_offres.ipynb)
+
 ## Ce que les mesures m'ont appris
 
 - **Des règles suffisent souvent.** Dans le projet 1, elles traitent 79 % des factures sans intervention. Dans le projet 5, une simple table d'actions résout déjà 5 litiges sur 7.
 - **Le modèle doit se mesurer en résultat métier.** Dans le projet 2, à 150 appels égaux, on passe de 16 signatures (tri par chiffre d'affaires) à 61.
-- **Les données comptent autant que l'algorithme.** Dans le projet 3, le réseau de neurones domine quand le signal se dégrade sans prévenir, mais une méthode classique le rattrape si elle a vu des exemples dégradés.
+- **Les données comptent autant que l'algorithme.** Dans le projet 3, le réseau de neurones domine quand le signal se dégrade sans prévenir, mais une méthode classique le rattrape au niveau de bruit qu'elle a déjà vu. Au-delà, le réseau reprend l'avantage.
 - **Tous les usages ne demandent pas le même modèle.** Un petit modèle local lit les appels d'offres sans erreur (projet 4), mais échoue comme agent : 3 litiges sur 7, contre 7 sur 7 pour DeepSeek hébergé chez Scaleway (projet 5).
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
@@ -47,6 +55,13 @@ uv run python -m p05_agent_litiges
 ```
 
 Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses modèles avec `uv run python -m commun.comparer`.
+
+### Dans VS Code
+
+1. Installer les extensions Python et Jupyter, puis ouvrir le dossier du dépôt.
+2. Dans le terminal : `uv sync --group notebooks`
+3. Ouvrir un notebook, cliquer sur **Select Kernel** (Sélectionner le noyau), puis choisir l'environnement Python `.venv` du projet.
+4. Cliquer sur **Run All** (Exécuter tout). Les notebooks 2 et 3 n'ont besoin ni de clé d'API, ni de GPU.
 
 ## Transparence
 
