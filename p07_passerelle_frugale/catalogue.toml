@@ -1,0 +1,28 @@
+# Modèles connus de la passerelle. Tarifs en euros par million de tokens.
+# Source : https://www.scaleway.com/en/pricing/model-as-a-service/ (relevés le 30/12/2026).
+# Un modèle local n'a pas de tarif au token : son coût est le matériel et l'électricité, non chiffrés ici.
+
+[modeles."mistral-small-3.2-24b-instruct-2506"]
+lieu = "heberge"
+entree = 0.15
+sortie = 0.35
+
+[modeles."gemma-4-26b-a4b-it"]
+lieu = "heberge"
+entree = 0.25
+sortie = 0.50
+
+[modeles."deepseek-v4.1-flash-1214"]
+lieu = "heberge"
+entree = 0.60
+sortie = 1.80
+
+[modeles."mistral-medium-3.5-128b"]
+lieu = "heberge"
+entree = 1.50
+sortie = 7.50
+
+[modeles."glm-5.3"]
+lieu = "heberge"
+entree = 1.80
+sortie = 5.50

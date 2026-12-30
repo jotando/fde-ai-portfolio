@@ -1,0 +1,130 @@
+[
+{
+"id": "R01",
+"service": "MAINTENANCE",
+"arret": true,
+"entree": 269,
+"sortie": 237,
+"secondes": 2.46
+},
+{
+"id": "R02",
+"service": "LOGISTIQUE",
+"arret": false,
+"entree": 271,
+"sortie": 203,
+"secondes": 2.19
+},
+{
+"id": "R03",
+"service": "QUALITE",
+"arret": false,
+"entree": 272,
+"sortie": 219,
+"secondes": 2.3
+},
+{
+"id": "R04",
+"service": "MAINTENANCE",
+"arret": false,
+"entree": 269,
+"sortie": 317,
+"secondes": 2.58
+},
+{
+"id": "R05",
+"service": "INFORMATIQUE",
+"arret": true,
+"entree": 272,
+"sortie": 572,
+"secondes": 9.93
+},
+{
+"id": "R06",
+"service": "SECURITE",
+"arret": false,
+"entree": 269,
+"sortie": 243,
+"secondes": 3.98
+},
+{
+"id": "R07",
+"service": "QUALITE",
+"arret": false,
+"entree": 277,
+"sortie": 251,
+"secondes": 1.54
+},
+{
+"id": "R08",
+"service": "MAINTENANCE",
+"arret": false,
+"entree": 276,
+"sortie": 321,
+"secondes": 1.8
+},
+{
+"id": "R09",
+"service": "LOGISTIQUE",
+"arret": true,
+"entree": 270,
+"sortie": 334,
+"secondes": 1.83
+},
+{
+"id": "R10",
+"service": "LOGISTIQUE",
+"arret": false,
+"entree": 270,
+"sortie": 362,
+"secondes": 1.76
+},
+{
+"id": "R11",
+"service": "SECURITE",
+"arret": true,
+"entree": 268,
+"sortie": 382,
+"secondes": 1.85
+},
+{
+"id": "R12",
+"service": "MAINTENANCE",
+"arret": false,
+"entree": 265,
+"sortie": 234,
+"secondes": 1.54
+},
+{
+"id": "R13",
+"service": "MAINTENANCE",
+"arret": false,
+"entree": 270,
+"sortie": 245,
+"secondes": 1.43
+},
+{
+"id": "R14",
+"service": "QUALITE",
+"arret": true,
+"entree": 269,
+"sortie": 424,
+"secondes": 1.96
+},
+{
+"id": "R15",
+"service": "LOGISTIQUE",
+"arret": false,
+"entree": 267,
+"sortie": 210,
+"secondes": 10.85
+},
+{
+"id": "R16",
+"service": "INFORMATIQUE",
+"arret": false,
+"entree": 274,
+"sortie": 228,
+"secondes": 1.24
+}
+]
