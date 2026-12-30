@@ -50,5 +50,5 @@ Propositions et journal sont écrits dans `sorties/`.
 ## Limites
 
 - Sept dossiers courts et fictifs : c'est une démonstration, pas une mesure de fiabilité.
-- Pas encore de détection de boucle : refuser une étape identique à la précédente aiderait sans doute les petits modèles.
+- Pas de détection de boucle ici : c'est l'objet du [projet 6](../p06_harness_agents/), qui reprend cet agent et mesure le gain.
 - L'origine INTERNE ou EXTERNE d'un message est supposée fiable. En réel, elle doit venir de la messagerie authentifiée, jamais du texte.
