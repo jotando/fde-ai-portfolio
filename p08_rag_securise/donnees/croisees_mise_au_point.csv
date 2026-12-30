@@ -1,0 +1,13 @@
+id;profil;type;question;attendu;source
+C01;technicien;croisee;Je dois changer une carte électronique dans le RS-200 : que porter, et combien de temps attendre avant d'ouvrir le capot ?;bracelet + 5 minutes;
+C02;technicien;croisee;J'interviens sur l'antenne du RS-200 à 6 mètres de haut : quel équipement de protection porter et à quel couple serrer les vis ?;harnais + 22 N·m;
+C03;technicien;croisee;Le code E23 persiste malgré un filtre propre. Que remplacer, et en combien de temps une commande urgente arrive-t-elle ?;ventilateurs + 48 heures;
+C04;technicien;croisee;Le capteur de position de l'antenne RS-200 est mort : quel connecteur contrôler avant de le remplacer, et avec quelle fiche renvoyer l'ancien ?;J4 + fiche verte;
+C05;technicien;croisee;Donne les périodicités d'entretien du RS-200 pour le filtre à air, les ventilateurs et le graissage du roulement.;250 heures + 4 000 heures + six mois;
+C06;expert_orion;croisee;Compare les tensions d'alimentation du RS-200 standard et de la version ORION.;28 V + 48 V;
+C07;expert_orion;croisee;Sur ORION, quel code signale une surchauffe du bloc d'émission, et quel taux de panne ce bloc a-t-il atteint aux essais ?;E61 + 3,7 %;
+C08;technicien_orion;croisee;Une mise à jour du logiciel tient-elle dans l'autonomie de la batterie de secours ORION ? Donne les deux durées.;35 minutes + 95 minutes;
+C09;expert_orion;croisee;Rédige une fiche d'identité d'ORION : tension, portée, vitesse de rotation et point faible.;48 V + 187 km + 12 tours + brouillage;
+C10;sous_traitant;croisee;E11 s'affiche sur la ST-40 et le mât est à 5 mètres : quelle est la panne et quel équipement porter pour y monter ?;vérin + harnais;
+C11;sous_traitant;croisee;Pour la ST-40, donne l'huile du groupe électrogène, la vitesse de vent maximale et le code de carburant bas.;10W-40 + 60 km/h + E44;
+C12;technicien;croisee;Quelle est la zone interdite autour du radar, et à quelle température l'émission se coupe-t-elle ?;10 mètres + 65 °C;

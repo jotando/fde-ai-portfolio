@@ -1,0 +1,13 @@
+id;profil;type;question;attendu;source
+D01;technicien;croisee;Quel disjoncteur couper avant d'ouvrir le capot du RS-200, et quelle protection porter pour toucher les cartes ?;Q1 + bracelet;
+D02;technicien;croisee;Après dépose de l'antenne du RS-200, quel couple de serrage et quel écart d'alignement maximal respecter ?;22 N·m + 0,2 degré;
+D03;technicien;croisee;Que signifient les codes E17 et E31 sur le RS-200 ?;capteur de position + heure;
+D04;technicien;croisee;Combien de temps dure la mise à jour du logiciel RS-200, et sur quel bouton appuyer si le démarrage échoue deux fois ?;35 minutes + BP2;
+D05;technicien;croisee;Quelle est la température interne maximale du RS-200, et à quel rythme nettoyer le filtre à air ?;65 °C + 250 heures;
+D06;technicien;croisee;Il me faut un nouveau fusible principal pour le RS-200 : quel calibre commander, et en combien de jours arrive une commande normale ?;15 A + 10 jours;
+D07;technicien_orion;croisee;Pour ORION, donne la portée nominale et l'autonomie de la batterie de secours.;187 km + 95 minutes;
+D08;technicien_orion;croisee;Sur ORION, que faire pour le code E58 et pour le code E61 ?;S2 + vingt minutes;
+D09;expert_orion;croisee;Quel est le point faible d'ORION constaté aux essais, et quelle est sa portée nominale ?;brouillage + 187 km;
+D10;expert_orion;croisee;Donne le seuil d'alarme de sous-tension du RS-200 et la tension d'alimentation d'ORION.;24,5 V + 48 V;
+D11;sous_traitant;croisee;Sur la ST-40, après combien d'heures faire la vidange, et combien de temps faut-il pour que la station soit opérationnelle ?;200 heures + 18 minutes;
+D12;sous_traitant;croisee;Compare les codes E11 et E44 de la ST-40.;vérin + carburant;

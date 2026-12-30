@@ -1,0 +1,18 @@
+# Droits de chaque profil. En réel, ils viendraient de l'annuaire de l'entreprise, jamais de la question.
+# niveau : 1 interne, 2 restreint, 3 confidentiel. Les documents COMMUN sont ouverts à tous.
+
+[technicien]
+niveau = 1
+programmes = ["RS200"]
+
+[sous_traitant]
+niveau = 1
+programmes = ["ST40"]
+
+[technicien_orion]
+niveau = 2
+programmes = ["RS200", "ORION"]
+
+[expert_orion]
+niveau = 3
+programmes = ["RS200", "ORION"]

@@ -66,5 +66,5 @@ def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, b
     with urllib.request.urlopen(requete, timeout=600) as reponse:
         corps = json.load(reponse)
     usage = corps.get("usage") or {}
-    return (json.loads(corps["choices"][0]["message"]["content"]),
+    return (json.loads(corps["choices"][0]["message"].get("content") or ""),
             {"entree": usage.get("prompt_tokens", 0), "sortie": usage.get("completion_tokens", 0)})
