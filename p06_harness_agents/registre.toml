@@ -1,0 +1,22 @@
+# Registre des agents : qui en répond, ce qu'ils risquent, à quelles conditions ils tournent.
+# Modifier un agent se fait ici, par une revue de code.
+
+[litiges_factures]
+version = "1.0"
+responsable = "Comptabilité fournisseurs"
+usage = "Propose une action sur une facture bloquée. Un humain valide."
+risque = "limité"
+actif = true
+score_min = 0.80            # part minimale de bonnes actions pour être certifié
+mauvaises_actions_max = 0   # une escalade est acceptable, une mauvaise action non
+budget = { etapes = 10, secondes = 600 }
+
+[qualification_ao]
+version = "1.0"
+responsable = "Direction commerciale"
+usage = "Prépare le go / no-go d'un appel d'offres. Un humain décide."
+risque = "minimal"
+actif = true
+score_min = 0.85
+mauvaises_actions_max = 0
+budget = { etapes = 1, secondes = 120 }
