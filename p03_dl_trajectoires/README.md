@@ -1,6 +1,6 @@
 # 3. Deep learning : reconnaître le comportement d'un navire
 
-**Département :** production de service · **Contexte :** un opérateur de surveillance maritime par satellite, du type CLS
+**Département :** production de service · **Contexte :** un opérateur de surveillance maritime par satellite
 
 ## Le problème
 

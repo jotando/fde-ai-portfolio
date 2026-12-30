@@ -1,6 +1,6 @@
 # 5. IA agentique : instruire les factures bloquées
 
-**Département :** comptabilité · **Contexte :** un grand énergéticien, du type EDF · **Suite du** [projet 1](../p01_regles_factures/)
+**Département :** comptabilité · **Contexte :** un grand énergéticien · **Suite du** [projet 1](../p01_regles_factures/)
 
 ## Le problème
 

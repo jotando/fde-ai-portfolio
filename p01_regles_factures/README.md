@@ -1,6 +1,6 @@
 # 1. Règles écrites : contrôler les factures fournisseurs avant paiement
 
-**Département :** comptabilité · **Contexte :** un grand énergéticien, du type EDF, qui reçoit un flux continu de factures
+**Département :** comptabilité · **Contexte :** un grand énergéticien qui reçoit un flux continu de factures
 
 ## Le problème
 

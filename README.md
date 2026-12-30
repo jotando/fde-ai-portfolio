@@ -8,13 +8,13 @@ Ce dépôt le montre sur sept cas courts, exécutables et mesurés.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
-| [1](p01_regles_factures/) | Règles écrites | Bloquer les factures fausses ou frauduleuses avant paiement | Comptabilité | Énergie (type EDF) |
-| [2](p02_ml_prospects/) | Machine learning | Choisir les e-commerçants à appeler en premier | Prospection | Paiement (type Oney) |
-| [3](p03_dl_trajectoires/) | Deep learning | Reconnaître le comportement d'un navire | Production | Spatial et maritime (type CLS) |
-| [4](p04_genai_appels_offres/) | IA générative | Lire un appel d'offres et préparer le go / no-go | Commerce | Spatial et maritime (type CLS) |
-| [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie (type EDF) |
-| [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce (type Oney) |
-| [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique (type Airbus Atlantic) |
+| [1](p01_regles_factures/) | Règles écrites | Bloquer les factures fausses ou frauduleuses avant paiement | Comptabilité | Énergie |
+| [2](p02_ml_prospects/) | Machine learning | Choisir les e-commerçants à appeler en premier | Prospection | Paiement |
+| [3](p03_dl_trajectoires/) | Deep learning | Reconnaître le comportement d'un navire | Production | Spatial et maritime |
+| [4](p04_genai_appels_offres/) | IA générative | Lire un appel d'offres et préparer le go / no-go | Commerce | Spatial et maritime |
+| [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie |
+| [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce |
+| [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique |
 
 ## Voir la démarche pas à pas
 
@@ -73,4 +73,4 @@ Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses mo
 
 ## Transparence
 
-Les scénarios sont fictifs et toutes les données sont synthétiques. EDF, Oney, CLS et Airbus Atlantic sont cités pour situer le contexte : ces entreprises n'ont ni commandé, ni fourni, ni validé quoi que ce soit ici. Le code a été écrit avec l'aide de Claude Code.
+Les scénarios sont fictifs et toutes les données sont synthétiques. Les domaines servent à situer le contexte : aucune entreprise n'a commandé, fourni ou validé quoi que ce soit ici. Le code a été écrit avec l'aide de Claude Code.

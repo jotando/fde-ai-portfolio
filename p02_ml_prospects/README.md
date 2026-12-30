@@ -1,6 +1,6 @@
 # 2. Machine learning : choisir les e-commerçants à appeler en premier
 
-**Département :** prospection · **Contexte :** un spécialiste du paiement fractionné, du type Oney, qui démarche des sites marchands
+**Département :** prospection · **Contexte :** un spécialiste du paiement fractionné qui démarche des sites marchands
 
 ## Le problème
 

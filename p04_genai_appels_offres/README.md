@@ -1,6 +1,6 @@
 # 4. IA générative : préparer le go / no-go d'un appel d'offres
 
-**Département :** commerce · **Contexte :** un fournisseur de services spatiaux et maritimes, du type CLS, qui répond à des marchés publics
+**Département :** commerce · **Contexte :** un fournisseur de services spatiaux et maritimes qui répond à des marchés publics
 
 ## Le problème
 

@@ -1,6 +1,6 @@
 # 6. Harness d'agents : fiabiliser et gouverner une flotte
 
-**Département :** DSI, plateforme d'agents · **Contexte :** une banque du commerce, du type Oney, qui veut passer de quelques agents à une flotte · **Suite du** [projet 5](../p05_agent_litiges/)
+**Département :** DSI, plateforme d'agents · **Contexte :** une banque du commerce qui veut passer de quelques agents à une flotte · **Suite du** [projet 5](../p05_agent_litiges/)
 
 **Pour comprendre et présenter le projet :** [explication détaillée, schémas C4 et schéma de séquence](EXPLICATION.md)
 

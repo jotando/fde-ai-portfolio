@@ -1,6 +1,6 @@
 # 7. Passerelle IA frugale : le bon modèle, au bon endroit
 
-**Département :** production, DSI industrielle · **Contexte :** un industriel de l'aéronautique multi-sites, du type Airbus Atlantic
+**Département :** production, DSI industrielle · **Contexte :** un industriel de l'aéronautique multi-sites
 
 **Pour comprendre et présenter le projet :** [explication détaillée, schémas C4 et schéma de séquence](EXPLICATION.md)
 
