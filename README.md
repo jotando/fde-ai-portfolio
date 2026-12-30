@@ -1,10 +1,10 @@
-# Six problèmes métier, des règles écrites à la flotte d'agents
+# Sept problèmes métier, des règles écrites à la flotte d'agents
 
 [![tests](https://github.com/jotando/fde-ai-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/jotando/fde-ai-portfolio/actions)
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce dépôt le montre sur six cas courts, exécutables et mesurés.
+Ce dépôt le montre sur sept cas courts, exécutables et mesurés.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Ce dépôt le montre sur six cas courts, exécutables et mesurés.
 | [4](p04_genai_appels_offres/) | IA générative | Lire un appel d'offres et préparer le go / no-go | Commerce | Spatial et maritime (type CLS) |
 | [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie (type EDF) |
 | [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce (type Oney) |
+| [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique (type Airbus Atlantic) |
 
 ## Voir la démarche pas à pas
 
@@ -30,6 +31,7 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **Les données comptent autant que l'algorithme.** Dans le projet 3, le réseau de neurones domine quand le signal se dégrade sans prévenir, mais une méthode classique le rattrape au niveau de bruit qu'elle a déjà vu. Au-delà, le réseau reprend l'avantage.
 - **Tous les usages ne demandent pas le même modèle.** Un petit modèle local lit les appels d'offres sans erreur (projet 4), mais échoue comme agent : 3 litiges sur 7, contre 7 sur 7 pour DeepSeek hébergé chez Scaleway (projet 5).
 - **Ce qui entoure le modèle compte autant que lui.** Dans le projet 6, avec le même modèle (Mistral Small), un meilleur harness fait passer de 20 à 32 bonnes actions sur 36, et de 10 mauvaises actions à aucune.
+- **Plus gros ou plus compliqué n'est pas mieux.** Dans le projet 7, un modèle treize fois plus cher ne trie pas mieux les messages d'atelier, et faire voter plusieurs modèles dégrade le résultat.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 
@@ -38,7 +40,7 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 - **Une référence sans IA à chaque fois.** Un modèle doit prouver qu'il fait mieux que la méthode actuelle.
 - **Le modèle lit, le code décide.** Les seuils et les garde-fous sont dans le code, testés, et non dans une consigne.
 - **Un humain valide** toute action qui a un effet.
-- **Souveraineté par configuration.** Les projets 4, 5 et 6 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
+- **Souveraineté par configuration.** Les projets 4 à 7 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
 
 ## Lancer
 
@@ -51,6 +53,7 @@ uv run python -m p01_regles_factures
 uv run python -m p02_ml_prospects
 uv run python -m p03_dl_trajectoires
 uv run python -m p06_harness_agents panne
+uv run python -m p07_passerelle_frugale
 
 ollama pull qwen2.5-coder
 uv run python -m p04_genai_appels_offres
@@ -69,4 +72,4 @@ Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses mo
 
 ## Transparence
 
-Les scénarios sont fictifs et toutes les données sont synthétiques. EDF, Oney et CLS sont cités pour situer le contexte : ces entreprises n'ont ni commandé, ni fourni, ni validé quoi que ce soit ici. Le code a été écrit avec l'aide de Claude Code.
+Les scénarios sont fictifs et toutes les données sont synthétiques. EDF, Oney, CLS et Airbus Atlantic sont cités pour situer le contexte : ces entreprises n'ont ni commandé, ni fourni, ni validé quoi que ce soit ici. Le code a été écrit avec l'aide de Claude Code.
