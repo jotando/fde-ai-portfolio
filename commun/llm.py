@@ -33,6 +33,12 @@ def modele() -> str:
 
 def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> dict:
     """Appelle le modèle en imposant un schéma JSON à la réponse."""
+    return appeler_mesure(messages, schema, nom)[0]
+
+
+def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, base: str | None = None,
+                   cle: str | None = None) -> tuple[dict, dict]:
+    """Comme appeler_llm, avec les tokens consommés. Une autre adresse peut être visée (modèle du site, par exemple)."""
     corps = {
         "model": nom or modele(),
         "messages": messages,
@@ -45,13 +51,15 @@ def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> d
         },
     }
     requete = urllib.request.Request(
-        os.getenv("LLM_BASE_URL", "http://localhost:11434/v1").rstrip("/") + "/chat/completions",
+        (base or os.getenv("LLM_BASE_URL", "http://localhost:11434/v1")).rstrip("/") + "/chat/completions",
         data=json.dumps(corps).encode(),
         headers={
             "Content-Type": "application/json",
-            "Authorization": f"Bearer {os.getenv('LLM_API_KEY', 'local')}",
+            "Authorization": f"Bearer {cle or os.getenv('LLM_API_KEY', 'local')}",
         },
     )
     with urllib.request.urlopen(requete, timeout=600) as reponse:
-        contenu = json.load(reponse)["choices"][0]["message"]["content"]
-    return json.loads(contenu)
+        corps = json.load(reponse)
+    usage = corps.get("usage") or {}
+    return (json.loads(corps["choices"][0]["message"]["content"]),
+            {"entree": usage.get("prompt_tokens", 0), "sortie": usage.get("completion_tokens", 0)})
