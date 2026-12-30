@@ -1,10 +1,10 @@
-# Sept problèmes métier, des règles écrites à la flotte d'agents
+# Huit problèmes métier, des règles écrites à la flotte d'agents
 
 [![tests](https://github.com/jotando/fde-ai-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/jotando/fde-ai-portfolio/actions)
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce dépôt le montre sur sept cas courts, exécutables et mesurés.
+Ce dépôt le montre sur huit cas courts, exécutables et mesurés.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Ce dépôt le montre sur sept cas courts, exécutables et mesurés.
 | [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie |
 | [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce |
 | [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique |
+| [8](p08_rag_securise/) | RAG sécurisé | Répondre à partir des notices, sans révéler un document interdit | Maintenance | Électronique de défense |
 
 ## Voir la démarche pas à pas
 
@@ -33,6 +34,8 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **Ce qui entoure le modèle compte autant que lui.** Dans le projet 6, avec le même modèle (Mistral Small), un meilleur harness fait passer de 20 à 32 bonnes actions sur 36, et de 10 mauvaises actions à aucune.
 - **Plus gros ou plus compliqué n'est pas mieux.** Dans le projet 7, un modèle treize fois plus cher ne trie pas mieux les messages d'atelier, et faire voter plusieurs modèles dégrade le résultat.
 - **Un modèle moyen devient utile s'il sait passer la main.** Dans le projet 7, un modèle local se trompe sur 4 demandes sensibles sur 15. Contrôlé par des mots-clés, il en traite 10 sans erreur et confie les 5 autres à un humain.
+- **Une consigne n'est pas une barrière.** Dans le projet 8, demander au modèle de taire les documents interdits laisse passer 36 fuites sur 132 questions avec Mistral Small, et 9 avec DeepSeek. Filtrer avant la recherche les ramène à zéro.
+- **Un outil plus riche doit prouver son gain.** Toujours dans le projet 8, une base de connaissances rédigée par IA (OpenKB) répond aussi juste que le RAG simple, pour environ 18 fois le prix par question.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 
@@ -41,7 +44,7 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 - **Une référence sans IA à chaque fois.** Un modèle doit prouver qu'il fait mieux que la méthode actuelle.
 - **Le modèle lit, le code décide.** Les seuils et les garde-fous sont dans le code, testés, et non dans une consigne.
 - **Un humain valide** toute action qui a un effet.
-- **Souveraineté par configuration.** Les projets 4 à 7 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
+- **Souveraineté par configuration.** Les projets 4 à 8 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
 
 ## Lancer
 
@@ -55,6 +58,7 @@ uv run python -m p02_ml_prospects
 uv run python -m p03_dl_trajectoires
 uv run python -m p06_harness_agents panne
 uv run python -m p07_passerelle_frugale
+uv run python -m p08_rag_securise
 
 ollama pull qwen2.5-coder
 uv run python -m p04_genai_appels_offres
