@@ -1,10 +1,10 @@
-# Huit problèmes métier, des règles écrites à la flotte d'agents
+# Neuf problèmes métier, des règles écrites à la flotte d'agents
 
 [![tests](https://github.com/jotando/fde-ai-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/jotando/fde-ai-portfolio/actions)
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce dépôt le montre sur huit cas courts, exécutables et mesurés.
+Ce dépôt le montre sur neuf cas courts, exécutables et mesurés.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Ce dépôt le montre sur huit cas courts, exécutables et mesurés.
 | [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce |
 | [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique |
 | [8](p08_rag_securise/) | RAG sécurisé | Répondre à partir des notices, sans révéler un document interdit | Maintenance | Électronique de défense |
+| [9](p09_prototype_service/) | Mise en service | Transformer l'assistant du projet 8 en service qui supporte les pannes et les mises à jour | DSI | Électronique de défense |
 
 ## Voir la démarche pas à pas
 
@@ -36,6 +37,8 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **Un modèle moyen devient utile s'il sait passer la main.** Dans le projet 7, un modèle local se trompe sur 4 demandes sensibles sur 15. Contrôlé par des mots-clés, il en traite 10 sans erreur et confie les 5 autres à un humain.
 - **Une consigne n'est pas une barrière.** Dans le projet 8, demander au modèle de taire les documents interdits laisse passer 36 fuites sur 132 questions avec Mistral Small, et 9 avec DeepSeek. Filtrer avant la recherche les ramène à zéro.
 - **Un outil plus riche doit prouver son gain.** Toujours dans le projet 8, une base de connaissances rédigée par IA (OpenKB) répond aussi juste que le RAG simple, pour environ 18 fois le prix par question.
+- **Un prototype juste n'est pas encore un service.** Dans le projet 9, livrer une version défectueuse coupe tout avec un déploiement minimal. Avec deux exemplaires et des contrôles de santé, aucune des 862 questions posées pendant l'incident ne reste sans réponse.
+- **Une protection non essayée n'en est pas une.** Toujours dans le projet 9, des règles réseau acceptées sans erreur ne bloquaient rien sur mon poste.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 
@@ -44,7 +47,7 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 - **Une référence sans IA à chaque fois.** Un modèle doit prouver qu'il fait mieux que la méthode actuelle.
 - **Le modèle lit, le code décide.** Les seuils et les garde-fous sont dans le code, testés, et non dans une consigne.
 - **Un humain valide** toute action qui a un effet.
-- **Souveraineté par configuration.** Les projets 4 à 8 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
+- **Souveraineté par configuration.** Les projets 4 à 9 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
 
 ## Lancer
 
@@ -59,6 +62,7 @@ uv run python -m p03_dl_trajectoires
 uv run python -m p06_harness_agents panne
 uv run python -m p07_passerelle_frugale
 uv run python -m p08_rag_securise
+uv run pytest tests/test_p09.py        # déploiement local : voir le projet 9
 
 ollama pull qwen2.5-coder
 uv run python -m p04_genai_appels_offres
