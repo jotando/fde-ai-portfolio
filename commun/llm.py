@@ -31,10 +31,10 @@ def modele() -> str:
     return os.getenv("LLM_MODEL", "qwen2.5-coder:latest")
 
 
-def appeler_llm(messages: list[dict], schema: dict) -> dict:
+def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> dict:
     """Appelle le modèle en imposant un schéma JSON à la réponse."""
     corps = {
-        "model": modele(),
+        "model": nom or modele(),
         "messages": messages,
         "temperature": 0,
         "seed": 42,
