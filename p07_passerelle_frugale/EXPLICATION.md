@@ -158,8 +158,11 @@ Peu en euros sur ce cas, et je le dis : environ 2 000 € par an pour 10 000 mes
 **Pourquoi l'avoir écrite, alors qu'il existe des produits ?**
 Pour montrer les décisions. En production, je regarderais d'abord une passerelle existante, et je garderais le filtre métier et la sélection par la mesure.
 
-**Avez-vous testé un vrai modèle dans l'usine ?**
-Pas encore. Le mécanisme est testé avec de faux modèles. Tant qu'un modèle local n'a pas été mesuré, le sensible va à un humain.
+**Avez-vous testé un vrai modèle local ?**
+Oui, un modèle de 9 milliards de paramètres sur un simple ordinateur, pas dans une vraie usine. Seul, il se trompe sur 4 demandes sensibles sur 15. Avec les mots-clés comme second avis, 10 sont traitées sans erreur et 5 vont à un humain.
+
+**Pourquoi le double avis marche-t-il sur le site, et pas pour les modèles hébergés ?**
+Parce que l'issue d'un désaccord est différente. Sur le site, il mène à un humain : le second avis ne peut que freiner. Dans la cascade, il servait à trancher : deux avis faibles pouvaient battre un avis juste.
 
 **Quelle a été la principale erreur ?**
 Avoir cru qu'une cascade avec vote serait meilleure. Elle était plus chère et moins juste. Je l'ai retirée.

@@ -32,6 +32,7 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **Tous les usages ne demandent pas le même modèle.** Un petit modèle local lit les appels d'offres sans erreur (projet 4), mais échoue comme agent : 3 litiges sur 7, contre 7 sur 7 pour DeepSeek hébergé chez Scaleway (projet 5).
 - **Ce qui entoure le modèle compte autant que lui.** Dans le projet 6, avec le même modèle (Mistral Small), un meilleur harness fait passer de 20 à 32 bonnes actions sur 36, et de 10 mauvaises actions à aucune.
 - **Plus gros ou plus compliqué n'est pas mieux.** Dans le projet 7, un modèle treize fois plus cher ne trie pas mieux les messages d'atelier, et faire voter plusieurs modèles dégrade le résultat.
+- **Un modèle moyen devient utile s'il sait passer la main.** Dans le projet 7, un modèle local se trompe sur 4 demandes sensibles sur 15. Contrôlé par des mots-clés, il en traite 10 sans erreur et confie les 5 autres à un humain.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 

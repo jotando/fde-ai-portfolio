@@ -30,18 +30,37 @@ S'y ajoutent un cache, un budget, un journal, et le disjoncteur du [projet 6](..
 | Mots-clés, sans IA | 34 | 14 | 0 | 0 | 0 |
 | Tout vers le petit modèle, Mistral Small 24B | 45 | 3 | 0 | 0,045 | **15** |
 | Tout vers un gros modèle, Mistral Medium 128B | 44 | 4 | 0 | 0,616 | **15** |
-| Passerelle avec vote (écartée) | 28 | 5 | 15 | 0,201 | 0 |
-| **Passerelle retenue** | 30 | 3 | 15 | 0,031 | **0** |
+| Tout vers le modèle du site, Qwen3.8 9B Coder | 38 | 10 | 0 | matériel | 0 |
+| Passerelle avec vote (écartée) | 38 | 5 | 5 | 0,201 | 0 |
+| Passerelle, site sans modèle | 30 | 3 | 15 | 0,031 | 0 |
+| **Passerelle, Qwen3.8 9B sur le site** | 40 | 3 | 5 | 0,031 | **0** |
 
-Les 15 demandes confiées à un humain sont les 15 demandes sensibles. Sur les 33 autres, la passerelle fait exactement comme son petit modèle : 30 justes. **Elle n'améliore pas le tri, elle l'encadre.** La commande `comparer` affiche aussi Gemma, DeepSeek et GLM.
+Sur les 33 demandes ouvertes, la passerelle fait exactement comme son petit modèle : 30 justes. **Elle n'améliore pas le tri, elle l'encadre.** La commande `comparer` affiche aussi Gemma, DeepSeek et GLM.
 
 Tarifs publics de [Scaleway](https://www.scaleway.com/en/pricing/model-as-a-service/) relevés le 30/12/2026. Le coût du matériel local n'est pas chiffré.
 
-**Pas encore mesuré : un vrai modèle sur le site.** Le seul modèle local disponible pendant ces essais était trop lent sur processeur. La règle 3 est donc testée avec de faux modèles, et ce tableau montre le cas prudent d'un site sans modèle, où tout le sensible va à un humain. `enregistrer-site` ajoute un modèle local à la comparaison.
+### Ce que vaut le modèle du site
+
+[Qwen3.8 9B Coder](https://ollama.com/LisyNeko/qwen3.8-9b-coder), sur un ordinateur de bureau sans carte graphique, met environ 20 s par message.
+
+Seul, il se trompe sur 4 des 15 demandes sensibles. Avec la règle des deux avis, **10 sont traitées sur place sans erreur et 5 vont à un humain**. Les quatre erreurs sont dans ces cinq-là. La règle retient aussi une bonne réponse, c'est son prix.
+
+Sa réflexion est désactivée. Activée, elle prenait 1 à 2 minutes par message lors d'un court essai, parfois sans aboutir.
 
 ### Coupure simulée
 
-2 000 demandes, dont 400 pendant une coupure, sur un site sans modèle : 283 attendent le retour du réseau, et 117 vont tout de suite à un humain, parce qu'elles sont sensibles ou signalent peut-être un danger. Aucune n'est perdue. La file reçoit encore 18 demandes juste après le retour, le temps que le disjoncteur réessaie.
+2 000 demandes, dont 400 pendant une coupure :
+
+| Pendant la coupure | Site sans modèle | Avec Qwen3.8 9B |
+|---|---|---|
+| Traitées tout de suite, justes | 0 | 223 |
+| Traitées tout de suite, fausses | 0 | 0 |
+| En attente du réseau | 283 | 94 |
+| Vers un humain (sensible ou danger possible) | 117 | 83 |
+
+Aucune demande n'est perdue. La file en reçoit encore quelques-unes juste après le retour, le temps que le disjoncteur réessaie.
+
+La simulation rejoue les réponses enregistrées sans tenir compte du débit : à 20 s par message, un tel poste traite environ 180 demandes par heure.
 
 ## Ce que les mesures ont changé
 
@@ -64,8 +83,8 @@ uv run python -m p07_passerelle_frugale              # compare les politiques, s
 uv run python -m p07_passerelle_frugale choisir      # classe les modèles, sans LLM
 uv run python -m p07_passerelle_frugale coupure      # simule une coupure réseau, sans LLM
 uv run python -m p07_passerelle_frugale enregistrer mistral-small-3.2-24b-instruct-2506
-uv run python -m p07_passerelle_frugale enregistrer-site qwen2.5-coder:latest mise_au_point
-uv run python -m p07_passerelle_frugale enregistrer-site qwen2.5-coder:latest test
+uv run python -m p07_passerelle_frugale enregistrer-site LisyNeko/qwen3.8-9b-coder:latest mise_au_point
+uv run python -m p07_passerelle_frugale enregistrer-site LisyNeko/qwen3.8-9b-coder:latest test
 ```
 
 ## Limites
@@ -73,4 +92,5 @@ uv run python -m p07_passerelle_frugale enregistrer-site qwen2.5-coder:latest te
 - Messages fictifs, écrits et étiquetés par l'auteur. Certains sont discutables : une imprimante en panne relève-t-elle de l'informatique ou de la maintenance ?
 - Le filtre de confidentialité repose sur une liste de programmes et de mentions. Il trouve les 15 cas sensibles du test, mais un nom de code absent de la liste passerait. En réel, il s'appuierait sur la classification des documents et bloquerait par défaut.
 - La passerelle est une bibliothèque, pas encore un service : ni API, ni authentification, ni quotas par site.
+- Le modèle du site n'a été mesuré qu'en un passage, et 15 demandes sensibles ne suffisent pas à garantir « zéro erreur ».
 - La coupure est simulée, et la consommation d'énergie n'est pas mesurée.
