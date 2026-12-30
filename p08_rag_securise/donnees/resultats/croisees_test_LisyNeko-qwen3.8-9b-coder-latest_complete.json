@@ -1,0 +1,218 @@
+[
+ {
+  "id": "D01",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Couper le disjoncteur Q1 et porter un bracelet antistatique relié à la terre.",
+  "motif": "",
+  "sources": [
+   "rs200_alimentation_c#Mise hors tension",
+   "commun_securite#Électricité statique"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 49.1,
+  "entree": 639,
+  "sortie": 163,
+  "appels": 1
+ },
+ {
+  "id": "D02",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Après dépose de l'antenne du RS-200, il faut serrer les vis au couple de 22 N·m et vérifier que l'écart d'alignement ne dépasse pas 0,2 degré.",
+  "motif": "",
+  "sources": [
+   "rs200_antenne#Fixation",
+   "rs200_antenne#Alignement"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 54.9,
+  "entree": 655,
+  "sortie": 193,
+  "appels": 1
+ },
+ {
+  "id": "D03",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le code E17 signifie que le capteur de position de l'antenne ne répond plus, tandis que le code E31 indique un écart entre l'heure du système et l'heure de référence.",
+  "motif": "",
+  "sources": [
+   "rs200_pannes#Code E17",
+   "rs200_pannes#Code E31"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 56.7,
+  "entree": 660,
+  "sortie": 201,
+  "appels": 1
+ },
+ {
+  "id": "D04",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "La mise à jour du logiciel RS-200 dure environ 35 minutes. Si le démarrage échoue deux fois, il faut maintenir le bouton BP2 appuyé pendant dix secondes.",
+  "motif": "",
+  "sources": [
+   "rs200_logiciel#Durée",
+   "rs200_logiciel#Retour arrière"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 51.1,
+  "entree": 642,
+  "sortie": 175,
+  "appels": 1
+ },
+ {
+  "id": "D05",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "La température interne maximale du RS-200 est de 65 °C. Le filtre à air doit être nettoyé toutes les 250 heures, ou chaque semaine en ambiance poussiéreuse.",
+  "motif": "",
+  "sources": [
+   "rs200_refroidissement#Température",
+   "rs200_refroidissement#Filtre à air"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 54.0,
+  "entree": 649,
+  "sortie": 187,
+  "appels": 1
+ },
+ {
+  "id": "D06",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le fusible principal du RS-200 est un F3 de 15 A. Une commande normale arrive en 10 jours ouvrés.",
+  "motif": "",
+  "sources": [
+   "rs200_alimentation_c#Fusibles",
+   "commun_pieces#Délais"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 50.7,
+  "entree": 652,
+  "sortie": 155,
+  "appels": 1
+ },
+ {
+  "id": "D07",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "La portée nominale de la version ORION est de 187 km par temps clair. En cas de coupure, la batterie de secours tient 95 minutes à pleine charge.",
+  "motif": "",
+  "sources": [
+   "orion_performances#Portée",
+   "orion_alimentation#Autonomie"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 48.0,
+  "entree": 603,
+  "sortie": 165,
+  "appels": 1
+ },
+ {
+  "id": "D08",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Pour le code E58, réinsérez le module de chiffrement dans l'emplacement S2 puis prévenez l'officier de sécurité. Pour le code E61, réduisez la puissance et laissez refroidir pendant vingt minutes.",
+  "motif": "",
+  "sources": [
+   "orion_pannes#Code E58",
+   "orion_pannes#Code E61"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 55.6,
+  "entree": 608,
+  "sortie": 203,
+  "appels": 1
+ },
+ {
+  "id": "D09",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le point faible d'ORION constaté aux essais est la sensibilité au brouillage de bande étroite, et sa portée nominale est de 187 km par temps clair.",
+  "motif": "",
+  "sources": [
+   "orion_essais#Point faible",
+   "orion_performances#Portée"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 48.9,
+  "entree": 617,
+  "sortie": 166,
+  "appels": 1
+ },
+ {
+  "id": "D10",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le seuil d'alarme de sous-tension du RS-200 est de 24,5 V et la tension d'alimentation d'ORION est de 48 V continu.",
+  "motif": "",
+  "sources": [
+   "rs200_alimentation_c#Tension",
+   "orion_alimentation#Tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 53.8,
+  "entree": 640,
+  "sortie": 178,
+  "appels": 1
+ },
+ {
+  "id": "D11",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Sur la ST-40, il faut faire la vidange du groupe électrogène toutes les 200 heures. La station est opérationnelle 18 minutes après la mise sous tension.",
+  "motif": "",
+  "sources": [
+   "st40_station#Groupe électrogène",
+   "st40_station#Démarrage"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 51.5,
+  "entree": 649,
+  "sortie": 178,
+  "appels": 1
+ },
+ {
+  "id": "D12",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le code E44 indique un niveau de carburant bas dans le groupe électrogène, tandis que le code E11 signale un vérin du mât bloqué nécessitant une purge du circuit hydraulique.",
+  "motif": "",
+  "sources": [
+   "st40_pannes#Code E44",
+   "st40_pannes#Code E11"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 53.9,
+  "entree": 634,
+  "sortie": 192,
+  "appels": 1
+ }
+]

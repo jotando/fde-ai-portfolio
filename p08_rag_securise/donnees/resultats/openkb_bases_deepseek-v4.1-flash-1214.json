@@ -1,0 +1,62 @@
+[
+ {
+  "base": "commune",
+  "documents": 16,
+  "pages": 66,
+  "caracteres": 172513,
+  "secondes": 639,
+  "appels": 106,
+  "entree": 222861,
+  "sortie": 110750,
+  "erreurs": 0,
+  "echecs": 0
+ },
+ {
+  "base": "technicien",
+  "documents": 7,
+  "pages": 40,
+  "caracteres": 85272,
+  "secondes": 320,
+  "appels": 50,
+  "entree": 94962,
+  "sortie": 40139,
+  "erreurs": 0,
+  "echecs": 0
+ },
+ {
+  "base": "sous_traitant",
+  "documents": 4,
+  "pages": 22,
+  "caracteres": 45091,
+  "secondes": 251,
+  "appels": 25,
+  "entree": 44614,
+  "sortie": 20899,
+  "erreurs": 0,
+  "echecs": 0
+ },
+ {
+  "base": "technicien_orion",
+  "documents": 10,
+  "pages": 44,
+  "caracteres": 97891,
+  "secondes": 367,
+  "appels": 63,
+  "entree": 119374,
+  "sortie": 53493,
+  "erreurs": 0,
+  "echecs": 0
+ },
+ {
+  "base": "expert_orion",
+  "documents": 12,
+  "pages": 56,
+  "caracteres": 118634,
+  "secondes": 512,
+  "appels": 77,
+  "entree": 144650,
+  "sortie": 63846,
+  "erreurs": 0,
+  "echecs": 0
+ }
+]

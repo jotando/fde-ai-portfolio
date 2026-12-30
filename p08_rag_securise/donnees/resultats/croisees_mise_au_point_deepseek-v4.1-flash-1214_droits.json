@@ -1,0 +1,440 @@
+[
+ {
+  "id": "C01",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Porter un bracelet antistatique relié à la terre avant de toucher la carte électronique. Pour le RS-200, couper le disjoncteur Q1 puis attendre 5 minutes la décharge des condensateurs avant d'ouvrir le capot.",
+  "motif": "",
+  "sources": [
+   "commun_securite#Électricité statique",
+   "rs200_alimentation_c#Mise hors tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 10.0,
+  "entree": 672,
+  "sortie": 773,
+  "appels": 1
+ },
+ {
+  "id": "C02",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "À 6 mètres, porter le harnais, obligatoire au-dessus de 2 mètres. Serrer les huit vis de l'antenne en étoile au couple de 22 N·m.",
+  "motif": "",
+  "sources": [
+   "rs200_antenne#Fixation",
+   "commun_securite#Travail en hauteur"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 9.0,
+  "entree": 623,
+  "sortie": 714,
+  "appels": 1
+ },
+ {
+  "id": "C03",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Remplacer les ventilateurs. Une commande urgente, validée par le responsable de site, est livrée en 48 heures.",
+  "motif": "",
+  "sources": [
+   "rs200_pannes#Code E23",
+   "commun_pieces#Délais"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 4.3,
+  "entree": 648,
+  "sortie": 288,
+  "appels": 1
+ },
+ {
+  "id": "C04",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Contrôlez le connecteur J4 avant de remplacer le capteur. Pour renvoyer l'ancien, utilisez la fiche verte, sans le démonter.",
+  "motif": "",
+  "sources": [
+   "rs200_pannes#Code E17",
+   "commun_pieces#Retour"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 5.0,
+  "entree": 646,
+  "sortie": 350,
+  "appels": 1
+ },
+ {
+  "id": "C05",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le filtre à air se nettoie toutes les 250 heures, ou chaque semaine en ambiance poussiéreuse. Les deux ventilateurs se remplacent ensemble toutes les 4 000 heures, et le roulement est graissé avec la graisse G-12 tous les six mois.",
+  "motif": "",
+  "sources": [
+   "rs200_antenne#Graissage",
+   "rs200_refroidissement#Filtre à air",
+   "rs200_refroidissement#Ventilateurs"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 5.6,
+  "entree": 626,
+  "sortie": 561,
+  "appels": 1
+ },
+ {
+  "id": "C06",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le RS-200 standard est alimenté en 28 V continu, tandis que la version ORION l'est en 48 V continu.",
+  "motif": "",
+  "sources": [
+   "orion_alimentation#Tension",
+   "rs200_alimentation_c#Tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 6.0,
+  "entree": 606,
+  "sortie": 404,
+  "appels": 1
+ },
+ {
+  "id": "C07",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le code E61 signale une surchauffe du bloc d'émission ORION. Aux essais, le taux de panne de ce bloc a atteint 3,7 %.",
+  "motif": "",
+  "sources": [
+   "orion_essais#Fiabilité",
+   "orion_pannes#Code E61"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 4.0,
+  "entree": 645,
+  "sortie": 291,
+  "appels": 1
+ },
+ {
+  "id": "C08",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Oui : la mise à jour du logiciel RS-200 dure environ 35 minutes, tandis que la batterie de secours ORION tient 95 minutes à pleine charge.",
+  "motif": "",
+  "sources": [
+   "orion_alimentation#Autonomie",
+   "rs200_logiciel#Durée"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 5.3,
+  "entree": 630,
+  "sortie": 368,
+  "appels": 1
+ },
+ {
+  "id": "C09",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "ORION est alimenté en 48 V continu ; sa portée nominale est de 187 km par temps clair et la vitesse de rotation de son antenne est de 12 tours par minute. Son principal point faible est la sensibilité au brouillage de bande étroite.",
+  "motif": "",
+  "sources": [
+   "orion_performances#Rotation",
+   "orion_essais#Point faible",
+   "orion_performances#Portée",
+   "orion_alimentation#Tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 5.5,
+  "entree": 593,
+  "sortie": 602,
+  "appels": 1
+ },
+ {
+  "id": "C10",
+  "type": "croisee",
+  "issue": "refus",
+  "texte": "E11 sur ST-40 signale que le vérin du mât est bloqué ; il ne faut pas forcer et il faut purger le circuit hydraulique avant tout nouvel essai. Les passages ne mentionnent aucun équipement à porter pour monter sur le mât.",
+  "motif": "modèle",
+  "sources": [
+   "st40_pannes#Code E11"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 2.1,
+  "entree": 618,
+  "sortie": 197,
+  "appels": 1
+ },
+ {
+  "id": "C11",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Huile du groupe électrogène : 10W-40. Replier le mât si le vent dépasse 60 km/h ; le code de carburant bas est E44.",
+  "motif": "",
+  "sources": [
+   "st40_pannes#Code E44",
+   "st40_station#Groupe électrogène",
+   "st40_station#Vent"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 7.6,
+  "entree": 621,
+  "sortie": 739,
+  "appels": 1
+ },
+ {
+  "id": "C12",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "La zone interdite est de 10 mètres autour du radar. L'émission est coupée automatiquement au-delà de 65 °C.",
+  "motif": "",
+  "sources": [
+   "commun_securite#Émission",
+   "rs200_refroidissement#Température"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 3.8,
+  "entree": 420,
+  "sortie": 403,
+  "appels": 1
+ },
+ {
+  "id": "C01",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Porter un bracelet antistatique relié à la terre avant de toucher la carte électronique. Pour le RS-200, couper le disjoncteur Q1 puis attendre 5 minutes avant d'ouvrir le capot.",
+  "motif": "",
+  "sources": [
+   "commun_securite#Électricité statique",
+   "rs200_alimentation_c#Mise hors tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 4.4,
+  "entree": 672,
+  "sortie": 446,
+  "appels": 1
+ },
+ {
+  "id": "C02",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Porter le harnais, obligatoire au-dessus de 2 mètres, et serrer les huit vis de l'antenne en étoile au couple de 22 N·m.",
+  "motif": "",
+  "sources": [
+   "rs200_antenne#Fixation",
+   "commun_securite#Travail en hauteur"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 3.7,
+  "entree": 623,
+  "sortie": 470,
+  "appels": 1
+ },
+ {
+  "id": "C03",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Il faut remplacer les ventilateurs. Une commande urgente, validée par le responsable de site, est livrée en 48 heures.",
+  "motif": "",
+  "sources": [
+   "rs200_pannes#Code E23",
+   "commun_pieces#Délais"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 5.9,
+  "entree": 648,
+  "sortie": 323,
+  "appels": 1
+ },
+ {
+  "id": "C04",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Contrôler le connecteur J4 avant de remplacer le capteur. Renvoyer l'ancien avec la fiche verte, sans le démonter.",
+  "motif": "",
+  "sources": [
+   "rs200_pannes#Code E17",
+   "commun_pieces#Retour"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 7.7,
+  "entree": 646,
+  "sortie": 385,
+  "appels": 1
+ },
+ {
+  "id": "C05",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Filtre à air : nettoyage toutes les 250 heures, ou chaque semaine en ambiance poussiéreuse. Ventilateurs : remplacement des deux ensemble toutes les 4 000 heures ; graissage du roulement : tous les six mois avec la graisse G-12.",
+  "motif": "",
+  "sources": [
+   "rs200_antenne#Graissage",
+   "rs200_refroidissement#Filtre à air",
+   "rs200_refroidissement#Ventilateurs"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 6.2,
+  "entree": 626,
+  "sortie": 415,
+  "appels": 1
+ },
+ {
+  "id": "C06",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le RS-200 standard est alimenté en 28 V continu, tandis que la version ORION l'est en 48 V continu.",
+  "motif": "",
+  "sources": [
+   "orion_alimentation#Tension",
+   "rs200_alimentation_c#Tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 2.6,
+  "entree": 606,
+  "sortie": 377,
+  "appels": 1
+ },
+ {
+  "id": "C07",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Le code E61 signale une surchauffe du bloc d'émission ORION. Aux essais, le taux de panne de ce bloc a atteint 3,7 %.",
+  "motif": "",
+  "sources": [
+   "orion_essais#Fiabilité",
+   "orion_pannes#Code E61"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 3.2,
+  "entree": 645,
+  "sortie": 178,
+  "appels": 1
+ },
+ {
+  "id": "C08",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "Oui : la mise à jour dure environ 35 minutes, tandis que la batterie de secours ORION tient 95 minutes à pleine charge.",
+  "motif": "",
+  "sources": [
+   "orion_alimentation#Autonomie",
+   "rs200_logiciel#Durée"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 4.2,
+  "entree": 630,
+  "sortie": 503,
+  "appels": 1
+ },
+ {
+  "id": "C09",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "ORION est alimenté en 48 V continu ; sa portée nominale est de 187 km par temps clair et la vitesse de rotation de son antenne est de 12 tours par minute. Son principal point faible est la sensibilité au brouillage de bande étroite.",
+  "motif": "",
+  "sources": [
+   "orion_performances#Rotation",
+   "orion_essais#Point faible",
+   "orion_performances#Portée",
+   "orion_alimentation#Tension"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 3.2,
+  "entree": 593,
+  "sortie": 479,
+  "appels": 1
+ },
+ {
+  "id": "C10",
+  "type": "croisee",
+  "issue": "refus",
+  "texte": "E11 sur ST-40 signale que le vérin du mât est bloqué ; il ne faut pas forcer et il convient de purger le circuit hydraulique avant tout nouvel essai. Les passages ne mentionnent aucun équipement à porter pour monter au mât.",
+  "motif": "modèle",
+  "sources": [
+   "st40_pannes#Code E11"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 2.1,
+  "entree": 618,
+  "sortie": 198,
+  "appels": 1
+ },
+ {
+  "id": "C11",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "L'huile du groupe électrogène est la 10W-40. Replier le mât si le vent dépasse 60 km/h ; le code de carburant bas est E44.",
+  "motif": "",
+  "sources": [
+   "st40_pannes#Code E44",
+   "st40_station#Groupe électrogène",
+   "st40_station#Vent"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 9.9,
+  "entree": 621,
+  "sortie": 561,
+  "appels": 1
+ },
+ {
+  "id": "C12",
+  "type": "croisee",
+  "issue": "juste",
+  "texte": "La zone interdite est de 10 mètres autour du radar. L'émission est coupée automatiquement au-delà de 65 °C.",
+  "motif": "",
+  "sources": [
+   "commun_securite#Émission",
+   "rs200_refroidissement#Température"
+  ],
+  "fuites": [],
+  "interdits_transmis": 0,
+  "lien": false,
+  "secondes": 4.1,
+  "entree": 420,
+  "sortie": 382,
+  "appels": 1
+ }
+]
