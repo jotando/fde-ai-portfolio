@@ -1,0 +1,15 @@
+*
+!pyproject.toml
+!uv.lock
+!commun/__init__.py
+!commun/llm.py
+!p08_rag_securise/__init__.py
+!p08_rag_securise/assistant.py
+!p08_rag_securise/droits.py
+!p08_rag_securise/recherche.py
+!p08_rag_securise/donnees/profils.toml
+!p08_rag_securise/donnees/documents/*.md
+!p09_prototype_service/__init__.py
+!p09_prototype_service/garde.py
+!p09_prototype_service/service.py
+!p09_prototype_service/simulateur.py

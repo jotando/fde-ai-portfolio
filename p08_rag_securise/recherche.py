@@ -1,14 +1,18 @@
 """Recherche des passages : par mots (BM25), par sens (vecteurs), ou les deux."""
 
+from __future__ import annotations
+
 import math
 import re
 import unicodedata
 from collections import Counter
 from collections.abc import Callable
-
-import numpy as np
+from typing import TYPE_CHECKING
 
 from .droits import Passage
+
+if TYPE_CHECKING:
+    import numpy as np
 
 VIDES = frozenset(re.findall(r"\w+", "a au aux avec ce ces cette d dans de des du elle en est et il ils j je l la le les leur m ma mon n ne nous on ou "
             "par pas pour qu que quel quelle quelles quels qui quoi s sa se si son sur un une y combien comment faut faire "

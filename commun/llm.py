@@ -37,7 +37,7 @@ def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> d
 
 
 def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, base: str | None = None,
-                   cle: str | None = None, reflexion: str | None = None) -> tuple[dict, dict]:
+                   cle: str | None = None, reflexion: str | None = None, delai: float = 600) -> tuple[dict, dict]:
     """Comme appeler_llm, avec les tokens consommés.
 
     Une autre adresse peut être visée (modèle du site, par exemple). reflexion="none" demande une réponse directe.
@@ -63,7 +63,7 @@ def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, b
             "Authorization": f"Bearer {cle or os.getenv('LLM_API_KEY', 'local')}",
         },
     )
-    with urllib.request.urlopen(requete, timeout=600) as reponse:
+    with urllib.request.urlopen(requete, timeout=delai) as reponse:
         corps = json.load(reponse)
     usage = corps.get("usage") or {}
     return (json.loads(corps["choices"][0]["message"].get("content") or ""),
