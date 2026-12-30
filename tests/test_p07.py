@@ -1,8 +1,9 @@
 import pytest
 
 from p07_passerelle_frugale.confidentialite import masquer, motif_sensible
+from p07_passerelle_frugale.evaluer import par_passerelle
 from p07_passerelle_frugale.passerelle import DIFFERE, HUMAIN, REPONDU, Moteur, Passerelle, accord
-from p07_passerelle_frugale.selection import choisir, noter
+from p07_passerelle_frugale.selection import choisir, modeles_du_site, noter
 from p07_passerelle_frugale.tri import charger, regles
 
 PANNE = "La perceuse P12 est en panne, poste arrêté."
@@ -141,3 +142,10 @@ def test_lots_bien_formes():
         assert len({d["id"] for d in demandes}) == n
     assert motif_sensible("HORIZON", "Bruit sur le convoyeur") is None
     assert regles(PANNE)["service"] == "MAINTENANCE"
+
+
+def test_reponses_enregistrees_rien_de_sensible_ne_sort_et_le_site_ne_se_trompe_pas():
+    for site in modeles_du_site():
+        bilan, details = par_passerelle(charger("test"), site)
+        assert bilan["sensibles_sortis"] == 0
+        assert "faux" not in {d["issue"] for d in details if d["sensible"]}

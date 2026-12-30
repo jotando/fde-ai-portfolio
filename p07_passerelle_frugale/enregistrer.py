@@ -23,7 +23,9 @@ def enregistrer(modele: str, lot: str, local: bool = False, prefixe: str = "", p
         debut, erreur = time.perf_counter(), ""
         for essai in range(3):
             try:
-                reponse, usage = appeler_mesure(messages(masquer(d["texte"])), SCHEMA, prefixe + modele, base, "local" if local else None)
+                # Sur le processeur d'un site, un modèle qui réfléchit avant de répondre met plus d'une minute.
+                reponse, usage = appeler_mesure(messages(masquer(d["texte"])), SCHEMA, prefixe + modele, base,
+                                                "local" if local else None, "none" if local else None)
                 return {"id": d["id"], "service": reponse["service"], "arret": reponse["arret"], **usage,
                         "secondes": round(time.perf_counter() - debut, 2)}
             except (OSError, ValueError, KeyError) as e:
@@ -35,5 +37,5 @@ def enregistrer(modele: str, lot: str, local: bool = False, prefixe: str = "", p
         lignes = list(pool.map(repondre, charger(lot)))
     chemin = fichier(modele, lot)
     chemin.parent.mkdir(exist_ok=True)
-    chemin.write_text(json.dumps(lignes, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    chemin.write_text(json.dumps(lignes, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
     return chemin

@@ -37,8 +37,11 @@ def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> d
 
 
 def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, base: str | None = None,
-                   cle: str | None = None) -> tuple[dict, dict]:
-    """Comme appeler_llm, avec les tokens consommés. Une autre adresse peut être visée (modèle du site, par exemple)."""
+                   cle: str | None = None, reflexion: str | None = None) -> tuple[dict, dict]:
+    """Comme appeler_llm, avec les tokens consommés.
+
+    Une autre adresse peut être visée (modèle du site, par exemple). reflexion="none" demande une réponse directe.
+    """
     corps = {
         "model": nom or modele(),
         "messages": messages,
@@ -50,6 +53,8 @@ def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, b
             "json_schema": {"name": "reponse", "strict": True, "schema": schema},
         },
     }
+    if reflexion:
+        corps["reasoning_effort"] = reflexion
     requete = urllib.request.Request(
         (base or os.getenv("LLM_BASE_URL", "http://localhost:11434/v1")).rstrip("/") + "/chat/completions",
         data=json.dumps(corps).encode(),
