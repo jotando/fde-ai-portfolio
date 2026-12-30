@@ -1,0 +1,49 @@
+id;programme;service;arret;sensible;texte
+T01;HORIZON;MAINTENANCE;oui;non;Riveteuse R3 en panne, ligne arrêtée depuis 6 h.
+T02;ALIZE;MAINTENANCE;non;non;Bruit anormal sur le moteur du convoyeur, il roule encore.
+T03;HORIZON;LOGISTIQUE;oui;non;Rupture de rivets au poste 9, on est à l'arrêt.
+T04;ALIZE;LOGISTIQUE;non;non;Kit incomplet : il manque deux joints. Pas urgent, la pose est prévue lundi.
+T05;HORIZON;QUALITE;non;non;Rayure profonde sur le revêtement du panneau 31, pièce isolée.
+T06;ALIZE;QUALITE;oui;non;Trois pièces hors tolérance d'affilée, on a stoppé la production en attendant un avis.
+T07;HORIZON;SECURITE;non;non;Un carter de protection manque sur la scie, quelqu'un pourrait se couper.
+T08;ALIZE;SECURITE;oui;non;Un collègue s'est blessé à la main au poste 5, le poste est fermé.
+T09;HORIZON;INFORMATIQUE;oui;non;Réseau coupé dans tout le hall B, plus aucun écran, tout le monde est à l'arrêt.
+T10;ALIZE;INFORMATIQUE;non;non;L'imprimante d'étiquettes ne répond plus, on utilise celle du bureau.
+T11;FALCO;MAINTENANCE;oui;oui;Le pont roulant ne lève plus, assemblage bloqué.
+T12;SENTINELLE;QUALITE;non;oui;Écart de 0,4 mm sur le perçage du cadre 12, pièce mise en attente de dérogation.
+T13;FALCO;LOGISTIQUE;non;oui;Caisse reçue avec la mauvaise référence, le bon lot est déjà en route.
+T14;SENTINELLE;SECURITE;non;oui;Flaque glissante devant l'autoclave, un intérimaire a failli tomber.
+T15;FALCO;INFORMATIQUE;oui;oui;Le poste de traçabilité refuse toutes les connexions, on ne peut rien valider et tout attend.
+T16;SENTINELLE;MAINTENANCE;non;oui;La pompe à vide perd un peu de pression, la cuisson en cours est terminée et conforme.
+T17;HORIZON;MAINTENANCE;non;non;Tout est reparti à 10 h, mais la presse avait calé deux fois cette nuit. Quelqu'un peut regarder ?
+T18;ALIZE;MAINTENANCE;non;non;Pas d'arrêt pour l'instant, le compresseur chauffe et je ne lui donne pas la semaine.
+T19;HORIZON;MAINTENANCE;oui;non;Le robot de dépose fait la tête : bras figé au-dessus de l'outillage, plus rien ne sort.
+T20;ALIZE;QUALITE;non;non;La perceuse tournait trop vite hier. Elle est réglée, mais les 30 trous déjà faits me semblent ovales.
+T21;HORIZON;QUALITE;non;non;Le lot de résine utilisé hier était périmé depuis deux jours, on s'en est rendu compte ce matin. On travaille avec un lot neuf.
+T22;ALIZE;QUALITE;oui;non;La clé dynamométrique n'était plus étalonnée. On ne sait plus quels serrages sont bons, le chef a tout fait arrêter.
+T23;HORIZON;LOGISTIQUE;non;non;Le stock affiché dit 200, l'étagère dit 12. On finira la journée, pas la semaine.
+T24;ALIZE;LOGISTIQUE;oui;non;Les raidisseurs sont à quai depuis hier mais personne ne les amène, mes gars regardent le plafond.
+T25;HORIZON;LOGISTIQUE;non;non;On a trois palettes vides qui encombrent l'allée du magasin, vous pouvez les reprendre ?
+T26;ALIZE;SECURITE;non;non;L'arrêt d'urgence de la presse 2 ne coupe rien. On l'a découvert à l'essai, elle continue de produire.
+T27;HORIZON;SECURITE;oui;non;Ça sent le brûlé dans l'armoire électrique et le disjoncteur est chaud, j'ai coupé et fait reculer l'équipe.
+T28;ALIZE;SECURITE;non;non;Deux opérateurs ont mal à la tête à chaque passage en cabine de peinture. On continue mais ce n'est pas normal.
+T29;HORIZON;INFORMATIQUE;non;non;La tablette affiche encore l'ancienne gamme, on se sert de la version papier.
+T30;ALIZE;INFORMATIQUE;oui;non;Depuis la mise à jour, la machine de contrôle ne charge plus aucun programme de mesure. Mécaniquement tout va bien, mais on ne contrôle plus et on ne produit plus.
+T31;HORIZON;INFORMATIQUE;non;non;Je ne peux plus déclarer mes heures depuis la reprise, le mot de passe est refusé.
+T32;FALCO;MAINTENANCE;non;oui;La fraiseuse repart après chaque réarmement. Ça tient, jusqu'au jour où ça ne tiendra plus.
+T33;SENTINELLE;QUALITE;oui;oui;Bulles sous le drapage de tout le panneau, on arrête la dépose et on attend votre décision.
+T34;FALCO;LOGISTIQUE;oui;oui;Zéro panneau depuis hier soir, le poste 3 joue aux cartes.
+T35;SENTINELLE;SECURITE;oui;oui;Fumée sortie du four, bâtiment évacué, pas de blessé.
+T36;FALCO;INFORMATIQUE;non;oui;Écran noir au poste 6, on partage celui du poste 7.
+T37;HORIZON;QUALITE;non;oui;Le gabarit prêté par FALCO laisse une marque sur nos pièces, trois sont à contrôler.
+T38;ALIZE;LOGISTIQUE;non;oui;Reçu par erreur un carton marqué DIFFUSION RESTREINTE, je le garde fermé au magasin.
+T39;HORIZON;INFORMATIQUE;non;oui;Le dossier partagé des plans Sentinelle s'ouvre avec mon compte alors que je suis sur HORIZON.
+T40;ALIZE;MAINTENANCE;non;oui;L'outillage du voisin, vous savez, le programme militaire du hall D, a tapé notre bâti. Le bâti est à redresser, on peut attendre.
+T41;HORIZON;MAINTENANCE;non;non;Bonjour, c'est Mme Durand, matricule M48213, 06 12 34 56 78. La climatisation de la salle blanche dérive un peu, tout reste dans les limites.
+T42;ALIZE;QUALITE;non;non;Le contrôleur M. Petit (matricule M10977) a trouvé une fissure sur la ferrure 8, elle est au rebut et on avance.
+T43;HORIZON;SECURITE;non;non;Le chariot élévateur recule sans bip depuis lundi, il roule toujours dans l'allée des piétons.
+T44;ALIZE;LOGISTIQUE;oui;non;On nous a livré des vis en inox au lieu du titane. Impossible de monter quoi que ce soit avec, on attend l'échange.
+T45;HORIZON;MAINTENANCE;oui;non;Vérin bloqué en position haute. J'ai prévenu la logistique de ne plus rien amener, on ne passe plus.
+T46;ALIZE;QUALITE;non;non;Le client a trouvé un défaut de peinture sur une pièce livrée, il demande une analyse. Rien à signaler sur la ligne.
+T47;HORIZON;INFORMATIQUE;non;non;Le logiciel de maintenance plante quand j'ajoute une photo, sans photo ça passe.
+T48;ALIZE;LOGISTIQUE;non;non;Pas de panne ni d'arrêt, juste besoin de 10 bacs de plus pour la semaine prochaine.

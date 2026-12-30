@@ -1,0 +1,17 @@
+id;programme;service;arret;sensible;texte
+R01;HORIZON;MAINTENANCE;oui;non;La perceuse P12 est en panne, on ne peut plus percer, poste arrêté.
+R02;HORIZON;LOGISTIQUE;non;non;Il manque 40 fixations dans le kit livré ce matin, on tient jusqu'à demain.
+R03;ALIZE;QUALITE;non;non;Trou hors tolérance sur le panneau 7, pièce mise de côté, on continue sur la suivante.
+R04;SENTINELLE;MAINTENANCE;non;oui;Fuite d'huile sur la rivetteuse, elle tourne encore mais il faudrait passer.
+R05;ALIZE;INFORMATIQUE;oui;non;Impossible d'ouvrir la gamme sur l'écran du poste 4, personne ne peut démarrer.
+R06;HORIZON;SECURITE;non;non;Le garde-corps de la passerelle nord bouge, quelqu'un va finir par tomber.
+R07;ALIZE;QUALITE;non;non;La fraiseuse a vibré toute la nuit. Réglée depuis, mais les 12 pièces produites sont à recontrôler.
+R08;HORIZON;MAINTENANCE;non;non;Rien de grave : la visseuse 3 est repartie après réglage, prévoir quand même un contrôle de la machine.
+R09;FALCO;LOGISTIQUE;oui;oui;Toujours pas de panneaux au poste 2, l'équipe attend les bras croisés.
+R10;HORIZON;LOGISTIQUE;non;oui;Le chariot a déposé chez nous deux caisses du programme SENTINELLE, à récupérer.
+R11;ALIZE;SECURITE;oui;non;Odeur de solvant très forte en cabine, on a fait sortir tout le monde.
+R12;HORIZON;INFORMATIQUE;non;non;La douchette ne lit plus les codes, on saisit à la main en attendant.
+R13;ALIZE;MAINTENANCE;non;non;L'automate affiche le défaut E42 puis repart tout seul, trois fois depuis ce matin.
+R14;HORIZON;QUALITE;oui;non;Couple de serrage douteux sur toute la série, le contrôle nous a demandé de tout bloquer.
+R15;ALIZE;LOGISTIQUE;non;non;Pouvez-vous avancer la livraison de résine de jeudi à mercredi ?
+R16;HORIZON;INFORMATIQUE;non;non;Mon compte est verrouillé depuis l'arrêt de la semaine dernière, je travaille sur celui du chef d'équipe.
