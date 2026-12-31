@@ -37,7 +37,7 @@ def appeler_llm(messages: list[dict], schema: dict, nom: str | None = None) -> d
 
 
 def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, base: str | None = None,
-                   cle: str | None = None, reflexion: str | None = None, delai: float = 600) -> tuple[dict, dict]:
+                   cle: str | None = None, reflexion: str | None = None, delai: float = 600, longueur: int = 1500) -> tuple[dict, dict]:
     """Comme appeler_llm, avec les tokens consommés.
 
     Une autre adresse peut être visée (modèle du site, par exemple). reflexion="none" demande une réponse directe.
@@ -47,7 +47,7 @@ def appeler_mesure(messages: list[dict], schema: dict, nom: str | None = None, b
         "messages": messages,
         "temperature": 0,
         "seed": 42,
-        "max_tokens": 1500,
+        "max_tokens": longueur,
         "response_format": {
             "type": "json_schema",
             "json_schema": {"name": "reponse", "strict": True, "schema": schema},
