@@ -1,0 +1,43 @@
+[
+ {
+  "id": "d1",
+  "texte": "Comité projet du 4 novembre. L'export nocturne de la billettique vers la comptabilité est remplacé depuis lundi par une API. Le coût reste dans l'enveloppe. Prochaine réunion le 18.",
+  "attendu": [
+   {
+    "action": "changement_mode",
+    "de": "BILLET",
+    "vers": "COMPTA",
+    "mode": "api"
+   }
+  ]
+ },
+ {
+  "id": "d2",
+  "texte": "Point maintenance. L'équipe étudie la possibilité d'envoyer les besoins de pièces directement à la comptabilité, mais rien n'est arrêté à ce stade. Le flux entre la gestion de maintenance et le magasin reste inchangé.",
+  "attendu": []
+ },
+ {
+  "id": "d3",
+  "texte": "Compte rendu technique. La relation client reçoit désormais, par événement, les perturbations publiées par l'aide à l'exploitation. Cette mise en place a été recettée le 12.",
+  "attendu": [
+   {
+    "action": "ajout",
+    "de": "SAE",
+    "vers": "CLIENT",
+    "mode": "evenement"
+   }
+  ]
+ },
+ {
+  "id": "d4",
+  "texte": "Revue du décisionnel. La lecture directe de la base de l'aide à l'exploitation par l'entrepôt de données est supprimée ; les chiffres de régularité ne sont plus repris.",
+  "attendu": [
+   {
+    "action": "suppression",
+    "de": "SAE",
+    "vers": "DECIS",
+    "mode": "inconnu"
+   }
+  ]
+ }
+]

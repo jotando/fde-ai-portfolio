@@ -1,0 +1,119 @@
+# Cartographie déclarée d'un réseau de transport urbain fictif.
+# verifie : dernière relecture par le responsable. criticite : 1 confort, 2 important, 3 vital pour l'exploitation.
+
+[applications]
+PLANIF   = { nom = "Horaires et graphicage", processus = "Préparer l'offre", responsable = "Méthodes", criticite = 3, verifie = 2026-10-05, alias = ["outil de graphicage", "graphicage"] }
+ROULEM   = { nom = "Roulement des conducteurs", processus = "Préparer l'offre", responsable = "Exploitation", criticite = 3, verifie = 2026-09-12, alias = ["outil de roulement", "roulements"] }
+SAE      = { nom = "Aide à l'exploitation", processus = "Exploiter le réseau", responsable = "Exploitation", criticite = 3, verifie = 2026-11-20, alias = ["système d'aide à l'exploitation", "aide à l'exploitation"] }
+INFOV    = { nom = "Information voyageurs", processus = "Informer", responsable = "Marketing", criticite = 3, verifie = 2026-11-02, alias = ["information voyageurs", "info voyageurs"] }
+APPLI    = { nom = "Application mobile", processus = "Informer", responsable = "Marketing", criticite = 2, verifie = 2025-03-10, alias = ["application mobile", "appli mobile"] }
+SITE     = { nom = "Site internet", processus = "Informer", responsable = "Marketing", criticite = 2, verifie = 2026-08-15, alias = ["site internet", "site web"] }
+BILLET   = { nom = "Billettique", processus = "Vendre et contrôler", responsable = "Commercial", criticite = 3, verifie = 2026-10-28, alias = ["billettique"] }
+CLIENT   = { nom = "Relation client", processus = "Vendre et contrôler", responsable = "Commercial", criticite = 2, verifie = 2026-07-01, alias = ["outil de relation client", "relation client"] }
+GMAO     = { nom = "Gestion de la maintenance", processus = "Maintenir", responsable = "Maintenance", criticite = 3, verifie = 2026-11-11, alias = ["gestion de maintenance", "outil de maintenance"] }
+CAPTEUR  = { nom = "Collecte des capteurs", processus = "Maintenir", responsable = "", criticite = 2, verifie = 2025-01-20, alias = ["collecte des capteurs", "plateforme capteurs"] }
+STOCK    = { nom = "Magasin et pièces", processus = "Maintenir", responsable = "Maintenance", criticite = 2, verifie = 2026-06-18, alias = ["gestion du magasin", "magasin"] }
+RH       = { nom = "Ressources humaines", processus = "Gérer l'entreprise", responsable = "RH", criticite = 2, verifie = 2026-09-30, alias = ["ressources humaines", "SIRH"] }
+PAIE     = { nom = "Paie", processus = "Gérer l'entreprise", responsable = "RH", criticite = 2, verifie = 2026-09-30, alias = ["logiciel de paie", "paie"] }
+COMPTA   = { nom = "Comptabilité", processus = "Gérer l'entreprise", responsable = "Finance", criticite = 2, verifie = 2026-05-22, alias = ["comptabilité"] }
+DECIS    = { nom = "Entrepôt décisionnel", processus = "Piloter", responsable = "Performance", criticite = 1, verifie = 2024-11-04, alias = ["entrepôt décisionnel", "entrepôt de données"] }
+ECHANGE  = { nom = "Plateforme d'échange", processus = "Socle", responsable = "DSI", criticite = 3, verifie = 2026-12-01, alias = ["plateforme d'échange", "bus d'échange"] }
+
+# donnee : ce qui circule. mode : « api » ou « evenement » passe par le socle, « fichier » et « base » sont des liens directs.
+[[flux]]
+de = "PLANIF"
+vers = "SAE"
+donnee = "horaires"
+mode = "api"
+[[flux]]
+de = "PLANIF"
+vers = "INFOV"
+donnee = "horaires"
+mode = "api"
+[[flux]]
+de = "PLANIF"
+vers = "ROULEM"
+donnee = "services"
+mode = "fichier"
+[[flux]]
+de = "ROULEM"
+vers = "SAE"
+donnee = "affectations"
+mode = "api"
+[[flux]]
+de = "ROULEM"
+vers = "PAIE"
+donnee = "heures"
+mode = "fichier"
+[[flux]]
+de = "RH"
+vers = "ROULEM"
+donnee = "agents"
+mode = "api"
+[[flux]]
+de = "RH"
+vers = "PAIE"
+donnee = "agents"
+mode = "fichier"
+[[flux]]
+de = "SAE"
+vers = "INFOV"
+donnee = "temps réel"
+mode = "evenement"
+[[flux]]
+de = "SAE"
+vers = "DECIS"
+donnee = "régularité"
+mode = "base"
+[[flux]]
+de = "INFOV"
+vers = "APPLI"
+donnee = "temps réel"
+mode = "api"
+[[flux]]
+de = "INFOV"
+vers = "SITE"
+donnee = "temps réel"
+mode = "api"
+[[flux]]
+de = "BILLET"
+vers = "COMPTA"
+donnee = "recettes"
+mode = "fichier"
+[[flux]]
+de = "BILLET"
+vers = "CLIENT"
+donnee = "abonnements"
+mode = "base"
+[[flux]]
+de = "BILLET"
+vers = "DECIS"
+donnee = "validations"
+mode = "fichier"
+[[flux]]
+de = "CAPTEUR"
+vers = "GMAO"
+donnee = "alertes"
+mode = "base"
+[[flux]]
+de = "GMAO"
+vers = "STOCK"
+donnee = "besoins de pièces"
+mode = "api"
+[[flux]]
+de = "STOCK"
+vers = "COMPTA"
+donnee = "achats"
+mode = "fichier"
+[[flux]]
+de = "PAIE"
+vers = "COMPTA"
+donnee = "salaires"
+mode = "fichier"
+
+# Qui fait foi pour chaque donnée de référence.
+[references]
+"horaires" = ["PLANIF"]
+"agents" = ["RH"]
+"abonnements" = ["BILLET", "CLIENT"]
+"temps réel" = ["SAE"]
