@@ -1,10 +1,10 @@
-# Neuf problèmes métier, des règles écrites à la flotte d'agents
+# Treize problèmes métier, des règles écrites à la flotte d'agents
 
 [![tests](https://github.com/jotando/fde-ai-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/jotando/fde-ai-portfolio/actions)
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce dépôt le montre sur neuf cas courts, exécutables et mesurés.
+Ce dépôt le montre sur treize cas courts, exécutables et mesurés.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
@@ -17,6 +17,12 @@ Ce dépôt le montre sur neuf cas courts, exécutables et mesurés.
 | [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique |
 | [8](p08_rag_securise/) | RAG sécurisé | Répondre à partir des notices, sans révéler un document interdit | Maintenance | Électronique de défense |
 | [9](p09_prototype_service/) | Mise en service | Transformer l'assistant du projet 8 en service qui supporte les pannes et les mises à jour | DSI | Électronique de défense |
+| [10](p10_cartographie_si/) | Architecture d'entreprise | Tenir à jour la carte du système d'information et mesurer l'impact d'un changement | Architecture, DSI | Transport public |
+| [11](p11_agent_code_ci/) | Agent de code | Décider, avec des critères écrits d'avance, si un agent peut corriger nos tickets | Développement | Édition de logiciels |
+| [12](p12_suivi_modele/) | MLOps | Savoir quand remplacer un modèle en production | Sinistres | Assurance |
+| [13](p13_juge_agents/) | Évaluation d'agents | Vérifier le juge automatique avant de lui confier le travail d'autres agents | Analyse crédit | Banque d'investissement |
+
+Chaque projet contient une page `EXPLICATION.md`, qui part du besoin, décrit la solution avec des schémas, puis argumente les choix techniques.
 
 ## Voir la démarche pas à pas
 
@@ -39,6 +45,10 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **Un outil plus riche doit prouver son gain.** Toujours dans le projet 8, une base de connaissances rédigée par IA (OpenKB) répond aussi juste que le RAG simple, pour environ 18 fois le prix par question.
 - **Un prototype juste n'est pas encore un service.** Dans le projet 9, livrer une version défectueuse coupe tout avec un déploiement minimal. Avec deux exemplaires et des contrôles de santé, aucune des 862 questions posées pendant l'incident ne reste sans réponse.
 - **Une protection non essayée n'en est pas une.** Toujours dans le projet 9, des règles réseau acceptées sans erreur ne bloquaient rien sur mon poste.
+- **Une citation exacte ne suffit pas à croire un texte.** Dans le projet 10, un modèle a obéi à une instruction cachée dans un compte rendu, citation correcte à l'appui.
+- **De bons contrôles aident aussi l'agent.** Dans le projet 11, les refus expliqués du pipeline font passer un petit modèle de 5 à 7 tickets justes, sans aucun mauvais correctif à la relecture.
+- **La prudence a un prix.** Dans le projet 12, contrôler chaque remplacement de modèle ne réduit pas le coût par rapport à un réentraînement aveugle. Cela divise les mises en production par près de trois et signale une panne de fichier dès le premier mois.
+- **Un juge automatique se teste avant de servir.** Dans le projet 13, demander une note sur 5 à Mistral fait refuser au moins 37 bonnes notes sur 45. Des questions précises et des calculs faits par le code corrigent presque tout.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 
@@ -47,11 +57,11 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 - **Une référence sans IA à chaque fois.** Un modèle doit prouver qu'il fait mieux que la méthode actuelle.
 - **Le modèle lit, le code décide.** Les seuils et les garde-fous sont dans le code, testés, et non dans une consigne.
 - **Un humain valide** toute action qui a un effet.
-- **Souveraineté par configuration.** Les projets 4 à 9 tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
+- **Souveraineté par configuration.** Les projets à base de modèles de langage tournent en local avec Ollama, ou sur toute API compatible OpenAI, par exemple Scaleway.
 
 ## Lancer
 
-Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5 et 6 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf la simulation de panne.
+Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5, 6, 10, 11 et 13 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf pour les commandes du premier groupe.
 
 ```bash
 uv sync
@@ -63,11 +73,16 @@ uv run python -m p06_harness_agents panne
 uv run python -m p07_passerelle_frugale
 uv run python -m p08_rag_securise
 uv run pytest tests/test_p09.py        # déploiement local : voir le projet 9
+uv run python -m p10_cartographie_si
+uv run python -m p12_suivi_modele
 
 ollama pull qwen2.5-coder
 uv run python -m p04_genai_appels_offres
 uv run python -m p05_agent_litiges
 uv run python -m p06_harness_agents comparer
+uv run python -m p10_cartographie_si lire
+uv run python -m p11_agent_code_ci
+uv run python -m p13_juge_agents
 ```
 
 Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses modèles avec `uv run python -m commun.comparer`.
