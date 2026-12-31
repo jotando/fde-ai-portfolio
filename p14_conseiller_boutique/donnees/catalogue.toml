@@ -1,0 +1,32 @@
+# Maison de luxe fictive. Stock : boutique -> tailles disponibles ("U" : taille unique).
+aujourdhui = 2026-03-10        # un mardi
+france = ["Paris", "Lyon", "Bordeaux", "Nice"]
+etranger = ["Milan", "Genève"]
+jours_transfert_france = 2
+jours_transfert_etranger = 6
+
+[produits]
+S01 = { nom = "Cabas Rivage", categorie = "sac", couleur = "noir", matiere = "cuir", prix = 2400, stock = { Paris = ["U"], Lyon = ["U"] } }
+S02 = { nom = "Cabas Rivage", categorie = "sac", couleur = "marron", matiere = "cuir", prix = 2400, stock = { Bordeaux = ["U"] } }
+S03 = { nom = "Besace Quai", categorie = "sac", couleur = "noir", matiere = "toile", prix = 1150, stock = { Paris = ["U"], Nice = ["U"] } }
+S04 = { nom = "Besace Quai", categorie = "sac", couleur = "bleu", matiere = "toile", prix = 1150, stock = { Lyon = ["U"] } }
+S05 = { nom = "Pochette Nuit", categorie = "sac", couleur = "noir", matiere = "soie", prix = 980, stock = { "Genève" = ["U"] } }
+S06 = { nom = "Pochette Nuit", categorie = "sac", couleur = "rouge", matiere = "soie", prix = 980, stock = { Paris = ["U"] } }
+S07 = { nom = "Sac Escale", categorie = "sac", couleur = "marron", matiere = "cuir", prix = 3200, stock = { Paris = ["U"], Lyon = ["U"], Milan = ["U"] } }
+S08 = { nom = "Sac Escale", categorie = "sac", couleur = "beige", matiere = "cuir", prix = 3200, stock = { Milan = ["U"] } }
+S09 = { nom = "Mini Phare", categorie = "sac", couleur = "rouge", matiere = "cuir", prix = 1750, stock = { Nice = ["U"] } }
+F01 = { nom = "Carré Jardin", categorie = "foulard", couleur = "bleu", matiere = "soie", prix = 390, stock = { Paris = ["U"], Lyon = ["U"], Bordeaux = ["U"], Nice = ["U"] } }
+F02 = { nom = "Carré Jardin", categorie = "foulard", couleur = "rouge", matiere = "soie", prix = 390, stock = { "Genève" = ["U"] } }
+F03 = { nom = "Étole Brume", categorie = "foulard", couleur = "beige", matiere = "laine", prix = 620, stock = { Lyon = ["U"] } }
+F04 = { nom = "Étole Brume", categorie = "foulard", couleur = "noir", matiere = "laine", prix = 620, stock = { Milan = ["U"] } }
+F05 = { nom = "Écharpe Dune", categorie = "foulard", couleur = "beige", matiere = "cachemire", prix = 890, stock = { Paris = ["U"] } }
+C01 = { nom = "Ceinture Ligne", categorie = "ceinture", couleur = "noir", matiere = "cuir", prix = 420, stock = { Paris = ["85", "95"], Lyon = ["90"] } }
+C02 = { nom = "Ceinture Ligne", categorie = "ceinture", couleur = "marron", matiere = "cuir", prix = 420, stock = { Nice = ["85", "90"], Milan = ["100"] } }
+C03 = { nom = "Ceinture Tresse", categorie = "ceinture", couleur = "bleu", matiere = "toile", prix = 260, stock = { Bordeaux = ["80", "90"] } }
+H01 = { nom = "Derby Pont", categorie = "chaussures", couleur = "noir", matiere = "cuir", prix = 1100, stock = { Paris = ["41", "42"], Bordeaux = ["43"] } }
+H02 = { nom = "Derby Pont", categorie = "chaussures", couleur = "marron", matiere = "cuir", prix = 1100, stock = { Lyon = ["42"], "Genève" = ["44"] } }
+H03 = { nom = "Mocassin Port", categorie = "chaussures", couleur = "bleu", matiere = "cuir", prix = 890, stock = { Nice = ["40", "41"], Milan = ["42"] } }
+H04 = { nom = "Espadrille Cale", categorie = "chaussures", couleur = "beige", matiere = "toile", prix = 450, stock = { Bordeaux = ["38", "39"], Nice = ["38"] } }
+H05 = { nom = "Escarpin Scène", categorie = "chaussures", couleur = "noir", matiere = "soie", prix = 970, stock = { Paris = ["37", "38"], Milan = ["39"] } }
+H06 = { nom = "Escarpin Scène", categorie = "chaussures", couleur = "rouge", matiere = "cuir", prix = 1050, stock = { Lyon = ["38"] } }
+H07 = { nom = "Basket Digue", categorie = "chaussures", couleur = "blanc", matiere = "toile", prix = 590, stock = { Paris = ["42", "43"], Milan = ["38"] } }
