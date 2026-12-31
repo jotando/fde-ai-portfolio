@@ -1,0 +1,20 @@
+[
+{"id": "m00", "texte": "Un délice, mes enfants en redemandent.", "theme": "gout", "satisfait": true},
+{"id": "m01", "texte": "Enfin des biscuits qui ont du goût !", "theme": "gout", "satisfait": true},
+{"id": "m02", "texte": "Aucun goût, on dirait du carton.", "theme": "gout", "satisfait": false},
+{"id": "m03", "texte": "Beaucoup trop sucré, je n'ai pas fini le paquet.", "theme": "gout", "satisfait": false},
+{"id": "m04", "texte": "Très bon rapport qualité-prix.", "theme": "prix", "satisfait": true},
+{"id": "m05", "texte": "À ce prix-là, je fais le plein.", "theme": "prix", "satisfait": true},
+{"id": "m06", "texte": "Beaucoup trop cher pour ce que c'est.", "theme": "prix", "satisfait": false},
+{"id": "m07", "texte": "Le prix a encore augmenté, j'arrête.", "theme": "prix", "satisfait": false},
+{"id": "m08", "texte": "Le sachet refermable est très pratique.", "theme": "emballage", "satisfait": true},
+{"id": "m09", "texte": "Emballage en papier, bravo.", "theme": "emballage", "satisfait": true},
+{"id": "m10", "texte": "Impossible à ouvrir sans tout casser.", "theme": "emballage", "satisfait": false},
+{"id": "m11", "texte": "Trop de plastique pour trois biscuits.", "theme": "emballage", "satisfait": false},
+{"id": "m12", "texte": "Liste d'ingrédients courte, ça rassure.", "theme": "composition", "satisfait": true},
+{"id": "m13", "texte": "Sans huile de palme, merci.", "theme": "composition", "satisfait": true},
+{"id": "m14", "texte": "Bourré d'additifs, je repose.", "theme": "composition", "satisfait": false},
+{"id": "m15", "texte": "De l'huile de palme en 2026, vraiment ?", "theme": "composition", "satisfait": false},
+{"id": "m16", "texte": "Colis arrivé avec dix jours de retard.", "theme": "livraison", "satisfait": false},
+{"id": "m17", "texte": "Jamais reçu ma commande.", "theme": "livraison", "satisfait": false}
+]

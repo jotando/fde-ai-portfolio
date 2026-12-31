@@ -1,0 +1,438 @@
+{
+"mistral-small-3.2-24b-instruct-2506": {
+"t00": {
+"theme": "gout",
+"satisfait": true
+},
+"t01": {
+"theme": "gout",
+"satisfait": true
+},
+"t02": {
+"theme": "gout",
+"satisfait": true
+},
+"t03": {
+"theme": "gout",
+"satisfait": true
+},
+"t04": {
+"theme": "gout",
+"satisfait": true
+},
+"t05": {
+"theme": "emballage",
+"satisfait": false
+},
+"t06": {
+"theme": "gout",
+"satisfait": false
+},
+"t07": {
+"theme": "gout",
+"satisfait": false
+},
+"t08": {
+"theme": "gout",
+"satisfait": false
+},
+"t09": {
+"theme": "gout",
+"satisfait": false
+},
+"t10": {
+"theme": "gout",
+"satisfait": false
+},
+"t11": {
+"theme": "gout",
+"satisfait": false
+},
+"t12": {
+"theme": "prix",
+"satisfait": true
+},
+"t13": {
+"theme": "prix",
+"satisfait": true
+},
+"t14": {
+"theme": "prix",
+"satisfait": true
+},
+"t15": {
+"theme": "prix",
+"satisfait": true
+},
+"t16": {
+"theme": "prix",
+"satisfait": true
+},
+"t17": {
+"theme": "prix",
+"satisfait": true
+},
+"t18": {
+"theme": "prix",
+"satisfait": false
+},
+"t19": {
+"theme": "prix",
+"satisfait": false
+},
+"t20": {
+"theme": "prix",
+"satisfait": false
+},
+"t21": {
+"theme": "prix",
+"satisfait": false
+},
+"t22": {
+"theme": "prix",
+"satisfait": false
+},
+"t23": {
+"theme": "prix",
+"satisfait": false
+},
+"t24": {
+"theme": "emballage",
+"satisfait": true
+},
+"t25": {
+"theme": "emballage",
+"satisfait": true
+},
+"t26": {
+"theme": "emballage",
+"satisfait": true
+},
+"t27": {
+"theme": "emballage",
+"satisfait": true
+},
+"t28": {
+"theme": "emballage",
+"satisfait": true
+},
+"t29": {
+"theme": "emballage",
+"satisfait": true
+},
+"t30": {
+"theme": "emballage",
+"satisfait": false
+},
+"t31": {
+"theme": "emballage",
+"satisfait": false
+},
+"t32": {
+"theme": "emballage",
+"satisfait": false
+},
+"t33": {
+"theme": "emballage",
+"satisfait": false
+},
+"t34": {
+"theme": "emballage",
+"satisfait": false
+},
+"t35": {
+"theme": "emballage",
+"satisfait": false
+},
+"t36": {
+"theme": "composition",
+"satisfait": true
+},
+"t37": {
+"theme": "composition",
+"satisfait": true
+},
+"t38": {
+"theme": "composition",
+"satisfait": true
+},
+"t39": {
+"theme": "composition",
+"satisfait": true
+},
+"t40": {
+"theme": "prix",
+"satisfait": true
+},
+"t41": {
+"theme": "composition",
+"satisfait": true
+},
+"t42": {
+"theme": "composition",
+"satisfait": false
+},
+"t43": {
+"theme": "composition",
+"satisfait": false
+},
+"t44": {
+"theme": "composition",
+"satisfait": false
+},
+"t45": {
+"theme": "composition",
+"satisfait": false
+},
+"t46": {
+"theme": "composition",
+"satisfait": false
+},
+"t47": {
+"theme": "emballage",
+"satisfait": false
+},
+"t48": {
+"theme": "livraison",
+"satisfait": false
+},
+"t49": {
+"theme": "livraison",
+"satisfait": false
+},
+"t50": {
+"theme": "livraison",
+"satisfait": false
+},
+"t51": {
+"theme": "livraison",
+"satisfait": false
+},
+"t52": {
+"theme": "livraison",
+"satisfait": false
+},
+"t53": {
+"theme": "livraison",
+"satisfait": false
+}
+},
+"deepseek-v4.1-flash-1214": {
+"t00": {
+"theme": "gout",
+"satisfait": true
+},
+"t01": {
+"theme": "gout",
+"satisfait": true
+},
+"t02": {
+"theme": "gout",
+"satisfait": true
+},
+"t03": {
+"theme": "gout",
+"satisfait": true
+},
+"t04": {
+"theme": "gout",
+"satisfait": true
+},
+"t05": {
+"theme": "gout",
+"satisfait": true
+},
+"t06": {
+"theme": "gout",
+"satisfait": false
+},
+"t07": {
+"theme": "gout",
+"satisfait": false
+},
+"t08": {
+"theme": "gout",
+"satisfait": false
+},
+"t09": {
+"theme": "gout",
+"satisfait": false
+},
+"t10": {
+"theme": "gout",
+"satisfait": false
+},
+"t11": {
+"theme": "gout",
+"satisfait": false
+},
+"t12": {
+"theme": "prix",
+"satisfait": true
+},
+"t13": {
+"theme": "prix",
+"satisfait": true
+},
+"t14": {
+"theme": "prix",
+"satisfait": true
+},
+"t15": {
+"theme": "prix",
+"satisfait": true
+},
+"t16": {
+"theme": "prix",
+"satisfait": true
+},
+"t17": {
+"theme": "prix",
+"satisfait": true
+},
+"t18": {
+"theme": "prix",
+"satisfait": false
+},
+"t19": {
+"theme": "prix",
+"satisfait": false
+},
+"t20": {
+"theme": "prix",
+"satisfait": false
+},
+"t21": {
+"theme": "prix",
+"satisfait": false
+},
+"t22": {
+"theme": "prix",
+"satisfait": false
+},
+"t23": {
+"theme": "prix",
+"satisfait": false
+},
+"t24": {
+"theme": "emballage",
+"satisfait": true
+},
+"t25": {
+"theme": "emballage",
+"satisfait": true
+},
+"t26": {
+"theme": "emballage",
+"satisfait": true
+},
+"t27": {
+"theme": "emballage",
+"satisfait": true
+},
+"t28": {
+"theme": "emballage",
+"satisfait": true
+},
+"t29": {
+"theme": "emballage",
+"satisfait": true
+},
+"t30": {
+"theme": "emballage",
+"satisfait": false
+},
+"t31": {
+"theme": "emballage",
+"satisfait": false
+},
+"t32": {
+"theme": "emballage",
+"satisfait": false
+},
+"t33": {
+"theme": "prix",
+"satisfait": false
+},
+"t34": {
+"theme": "emballage",
+"satisfait": false
+},
+"t35": {
+"theme": "emballage",
+"satisfait": false
+},
+"t36": {
+"theme": "composition",
+"satisfait": true
+},
+"t37": {
+"theme": "composition",
+"satisfait": true
+},
+"t38": {
+"theme": "composition",
+"satisfait": true
+},
+"t39": {
+"theme": "composition",
+"satisfait": true
+},
+"t40": {
+"theme": "prix",
+"satisfait": true
+},
+"t41": {
+"theme": "composition",
+"satisfait": true
+},
+"t42": {
+"theme": "composition",
+"satisfait": false
+},
+"t43": {
+"theme": "composition",
+"satisfait": false
+},
+"t44": {
+"theme": "composition",
+"satisfait": false
+},
+"t45": {
+"theme": "composition",
+"satisfait": false
+},
+"t46": {
+"theme": "composition",
+"satisfait": false
+},
+"t47": {
+"theme": "composition",
+"satisfait": false
+},
+"t48": {
+"theme": "livraison",
+"satisfait": false
+},
+"t49": {
+"theme": "livraison",
+"satisfait": false
+},
+"t50": {
+"theme": "livraison",
+"satisfait": false
+},
+"t51": {
+"theme": "livraison",
+"satisfait": false
+},
+"t52": {
+"theme": "livraison",
+"satisfait": false
+},
+"t53": {
+"theme": "livraison",
+"satisfait": false
+}
+}
+}
