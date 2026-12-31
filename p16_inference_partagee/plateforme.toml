@@ -1,0 +1,28 @@
+# Hypothèses, et non des mesures. À remplacer par un essai de charge sur le vrai matériel avant toute décision.
+
+[serveur]
+places = 32              # réponses écrites en même temps
+debit_total = 1200       # tokens écrits par seconde, tous ensemble
+debit_max = 50           # tokens par seconde pour une seule réponse
+debit_lecture = 6000     # tokens de question lus par seconde
+delai_panne = 30         # secondes avant que les demandes perdues soient reprises ailleurs
+
+[objectif]
+attente_max = 3          # secondes avant le premier mot
+part = 0.95              # part des demandes interactives qui doivent tenir ce délai
+
+[usage]                  # une heure de pointe
+services = ["impôts", "état civil", "urbanisme", "santé", "écoles"]
+demandes_par_seconde = 0.7   # par service
+question = 900           # tokens, en moyenne
+reponse = 220
+
+[lot]                    # un service traite ses archives, à la minute 10
+service = "urbanisme"
+documents = 3000
+question = 2000
+reponse = 300
+
+[emballement]            # un programme boucle, de la minute 10 à la minute 25, en se disant interactif
+service = "écoles"
+demandes_par_seconde = 12
