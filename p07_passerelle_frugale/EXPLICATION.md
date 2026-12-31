@@ -6,6 +6,10 @@ Une passerelle IA est comme **le service courrier d'une usine**. Au lieu que cha
 
 « Frugale » veut dire : ne pas envoyer un camion pour livrer une lettre.
 
+## Le besoin
+
+Vingt sites veulent utiliser l'IA, chacun à sa façon. La direction doit pouvoir répondre à quatre questions : combien cela coûte, quelles données sortent, que se passe-t-il quand le réseau tombe, et que faire quand un modèle disparaît du catalogue ? **Ce qu'il faut réussir :** des règles communes à un seul endroit, sans ralentir les ateliers.
+
 ## Vue d'ensemble
 
 ```mermaid
@@ -132,6 +136,18 @@ sequenceDiagram
 | Un message de danger attend dans la file | Il va tout de suite à un humain | `_ouverte` |
 | Un modèle est retiré du catalogue | Le suivant prend sa place, déjà évalué | `choisir(retires=…)` |
 | Un programme envoie des messages en boucle | Cache, puis budget | `Passerelle` |
+
+## Les choix techniques, argumentés
+
+| Choix | Autre possibilité | Pourquoi ce choix |
+|---|---|---|
+| **Un point d'entrée unique** | Une règle dans chaque outil | Une règle se corrige une fois, et tout est compté au même endroit |
+| Confidentialité par **règles écrites** | Demander à un modèle | Il faudrait déjà lui envoyer la donnée. Une règle se relit |
+| Le **moins cher au-dessus d'un seuil** mesuré | Le meilleur modèle partout | Un modèle treize fois plus cher ne triait pas mieux |
+| **Pas de vote** entre modèles hébergés | Cascade avec vote | Essayée, plus chère et moins juste. Retirée |
+| **Deux avis** sur le site : modèle et mots-clés | Modèle local seul | Leurs erreurs diffèrent. Le désaccord indique quand appeler un humain |
+| **File d'attente** en cas de coupure | Répondre quand même | Une réponse incertaine peut attendre, sauf un danger |
+| **Réponses enregistrées**, puis rejouées | Appeler les modèles à chaque essai | Toutes les politiques sont comparées sur la même base, sans clé et sans coût |
 
 ## Les notions à maîtriser
 

@@ -2,6 +2,8 @@
 
 **Département :** comptabilité · **Contexte :** un grand énergéticien qui reçoit un flux continu de factures
 
+**Pour comprendre et présenter le projet :** [du besoin aux choix techniques, avec schémas](EXPLICATION.md)
+
 ## Le problème
 
 Avant de payer, un comptable compare la facture, la commande et la réception. Fait à la main, ce contrôle est lent, et un doublon ou un changement d'IBAN frauduleux peut passer.

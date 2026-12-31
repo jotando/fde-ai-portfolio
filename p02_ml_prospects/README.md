@@ -2,6 +2,8 @@
 
 **Département :** prospection · **Contexte :** un spécialiste du paiement fractionné qui démarche des sites marchands
 
+**Pour comprendre et présenter le projet :** [du besoin aux choix techniques, avec schémas](EXPLICATION.md)
+
 ## Le problème
 
 L'équipe commerciale peut appeler 150 prospects sur 1 500. Lesquels ? Trier par chiffre d'affaires est le réflexe habituel.

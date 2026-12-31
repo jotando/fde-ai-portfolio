@@ -6,6 +6,10 @@ Un prototype est comme **un bon plat cuisiné chez soi**. Un service est **un re
 
 La recette vient du [projet 8](../p08_rag_securise/) : un assistant qui répond aux techniciens à partir des notices. Ce projet n'y touche pas. Il construit le restaurant autour, puis provoque des incidents pour vérifier qu'il tient.
 
+## Le besoin
+
+L'assistant du projet 8 répond juste, mais sur un poste, lancé à la main. Pour le confier à des techniciens, il faut savoir qui l'appelle, tenir pendant les pannes, livrer une correction en journée, et revenir en arrière si elle est mauvaise. **Ce qu'il faut réussir :** que l'utilisateur ne voie pas les incidents, ou reçoive au moins un message clair.
+
 ## Vue d'ensemble
 
 ```mermaid
@@ -134,6 +138,20 @@ sequenceDiagram
 | Un exemplaire plante | Un second prend le relais | `replicas` |
 | On ne sait pas ce qui s'est passé | Une ligne de journal par question, des compteurs | `journaliser`, `/metrics` |
 | On ne sait pas si c'est utile | Un avis sur chaque réponse | `/questions/{id}/avis` |
+
+## Les choix techniques, argumentés
+
+| Choix | Autre possibilité | Pourquoi ce choix |
+|---|---|---|
+| **Ne pas réécrire** l'assistant | Une version « production » à part | Un seul cœur à tester : ses mesures restent valables |
+| **FastAPI** | Flask, Django | Contrôle les entrées d'après les types, et documente l'API tout seul |
+| **Clé stockée en empreinte** | Clé en clair | Si le fichier fuit, les clés ne sont pas utilisables |
+| **« Prêt » sans tester le modèle** | Vérifier aussi le modèle | Sa panne retirerait tous les exemplaires d'un coup |
+| **Refuser vite** quand c'est plein | Mettre en file | Une file qui s'allonge fait attendre tout le monde, puis échouer |
+| Image en **deux étapes**, liste blanche de fichiers | Copier tout le dossier | 130 Mo, sans outil de construction, et un `.env` ne peut pas y entrer |
+| **Terraform** | Commandes `kubectl` à la main | L'installation se relit, se rejoue et se compare |
+| **Kubernetes local** (`kind`) | Compte cloud | Gratuit, jetable, et ce sont les mêmes fichiers de déploiement |
+| **Épreuves de panne** | Croire la configuration | Elles ont révélé trois erreurs invisibles dans les fichiers |
 
 ## Les notions à maîtriser
 

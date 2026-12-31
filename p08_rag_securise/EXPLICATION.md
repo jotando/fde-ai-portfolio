@@ -8,6 +8,10 @@ La mauvaise méthode serait de tout lui donner à lire, en lui demandant d'être
 
 « RAG » veut dire : chercher d'abord les bons passages, puis faire répondre le modèle à partir d'eux.
 
+## Le besoin
+
+Un technicien perd du temps à chercher dans des notices, et une vieille version peut le mettre en danger. Mais certains documents sont réservés : les mettre tous dans un assistant, c'est risquer qu'il les répète. **Ce qu'il faut réussir :** une réponse juste, prouvée, à jour, et aucun document interdit qui fuit.
+
 ## Vue d'ensemble
 
 ```mermaid
@@ -153,6 +157,19 @@ sequenceDiagram
 | Il faut pouvoir enquêter | Journal avec le vrai motif | `_noter` |
 
 Les risques restants sont dans l'[analyse de risques](RISQUES.md).
+
+## Les choix techniques, argumentés
+
+| Choix | Autre possibilité | Pourquoi ce choix |
+|---|---|---|
+| **Filtrer avant** la recherche | Le demander au modèle, ou filtrer la réponse | Ce que le modèle n'a pas vu, il ne peut pas le dire. La consigne seule laisse 36 fuites sur 132 |
+| Recherche par **mots (BM25)** | Vecteurs | Références et codes de panne sont des mots exacts. Les vecteurs, mesurés, n'apportaient rien sur 39 passages |
+| Découpe par **section de document** | Blocs de taille fixe | Une section garde son sens et donne une source lisible |
+| **Citation exacte** contrôlée par le code | Lien donné par le modèle | Un lien peut être faux. Une phrase absente du passage se repère toujours |
+| **Nombres vérifiés** | Citation seule | Un couple de serrage faux est dangereux, même bien cité |
+| **Une seule phrase de refus** | Expliquer le refus | « Vous n'avez pas le droit » révèle que le document existe |
+| Écrit en **Python simple** | LangChain ou LlamaIndex | La sécurité se relit en quelques dizaines de lignes |
+| **RAG** plutôt que base compilée | OpenKB | Même justesse avec DeepSeek, environ 18 fois moins cher par question |
 
 ## Les notions à maîtriser
 

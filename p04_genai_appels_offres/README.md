@@ -2,6 +2,8 @@
 
 **Département :** commerce · **Contexte :** un fournisseur de services spatiaux et maritimes qui répond à des marchés publics
 
+**Pour comprendre et présenter le projet :** [du besoin aux choix techniques, avec schémas](EXPLICATION.md)
+
 ## Le problème
 
 Un avis de marché mélange objet, dates, montants et conditions éliminatoires. Il faut le lire en entier pour découvrir, parfois à la fin, une certification que l'on n'a pas.

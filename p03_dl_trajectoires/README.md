@@ -2,6 +2,8 @@
 
 **Département :** production de service · **Contexte :** un opérateur de surveillance maritime par satellite
 
+**Pour comprendre et présenter le projet :** [du besoin aux choix techniques, avec schémas](EXPLICATION.md)
+
 ## Le problème
 
 Un opérateur surveille des milliers de trajectoires. Il doit repérer vite celles qui comptent : navire en pêche, à la dérive (panne possible), en attente ou en simple transit.

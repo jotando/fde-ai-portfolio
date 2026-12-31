@@ -6,6 +6,10 @@ Un modèle d'IA ressemble à un intérimaire rapide, mais qui découvre l'entrep
 
 On n'a pas changé l'intérimaire. On a mieux organisé son poste.
 
+## Le besoin
+
+Une entreprise a déjà quelques agents, et veut en avoir beaucoup. Trois craintes l'arrêtent : l'agent qui tourne en rond, l'agent qui se trompe avec assurance, et l'agent que plus personne ne surveille. **Ce qu'il faut réussir :** plus de dossiers bien traités, presque aucune mauvaise action, et un responsable pour chaque agent.
+
 ## Le cas traité
 
 Une facture est bloquée, par exemple parce que son prix dépasse de 8 % celui de la commande. Faut-il corriger la commande ou réclamer un avoir ? La réponse est dans les messages : un acheteur a pu accepter la hausse, ou la refuser. L'agent lit et propose une action. **Un humain valide toujours.**
@@ -171,6 +175,18 @@ sequenceDiagram
 | Un appel réseau échoue | Panne passagère | Relances espacées |
 | Le modèle est en panne prolongée | Fournisseur indisponible | Disjoncteur, puis modèle certifié suivant |
 | Quelqu'un change de modèle sans réévaluer | Aucun contrôle | Le certificat ne vaut que pour un modèle donné |
+
+## Les choix techniques, argumentés
+
+| Choix | Autre possibilité | Pourquoi ce choix |
+|---|---|---|
+| Améliorer **ce qui entoure** le modèle | Prendre un plus gros modèle | Se teste et se garde quand on change de modèle. La contre-lecture ajoute toutefois un appel |
+| **Schéma reconstruit** à chaque étape | Longue consigne avec des interdits | Une action impossible à écrire n'a pas besoin d'être interdite |
+| **Contre-lecture** par une question fermée, sans la réponse | Demander « es-tu sûr ? » | Un modèle à qui l'on montre sa réponse a tendance à la confirmer |
+| **Escalade** en cas de désaccord | Faire voter plusieurs fois | Un humain dérangé coûte moins cher qu'une mauvaise action |
+| **Registre et certificat** dans des fichiers | Un tableau tenu à la main | Le programme peut refuser un modèle non évalué |
+| Certificat lié à une **empreinte** | Lié au nom de l'agent | Changer la consigne ou le modèle annule l'évaluation, automatiquement |
+| **Disjoncteur**, puis modèle suivant | Relancer sans fin | On ne s'acharne pas sur un fournisseur en panne |
 
 ## Les constituants
 

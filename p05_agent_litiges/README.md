@@ -2,6 +2,8 @@
 
 **Département :** comptabilité · **Contexte :** un grand énergéticien · **Suite du** [projet 1](../p01_regles_factures/)
 
+**Pour comprendre et présenter le projet :** [du besoin aux choix techniques, avec schémas](EXPLICATION.md)
+
 ## Le problème
 
 Les règles du projet 1 disent « prix supérieur de 9 % ». Elles ne disent pas quoi faire. La réponse est dans les messages : un acheteur a pu accepter la hausse, ou la refuser. Un comptable doit ouvrir chaque dossier pour le savoir.
