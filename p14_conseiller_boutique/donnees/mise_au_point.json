@@ -1,7 +1,0 @@
-[
-{"id": "d1", "client": ["Bonjour, je cherche un sac noir en cuir pour ma femme, je passe à la boutique de Lyon cet après-midi."], "attendu": {"categorie": "sac", "couleurs": ["noir"], "matieres": ["cuir"], "ville": "Lyon", "date_limite": "2026-03-10"}},
-{"id": "d2", "client": ["Un foulard beige, 700 € au grand maximum, à Paris. J'ai le temps, disons avant la fin du mois."], "attendu": {"categorie": "foulard", "couleurs": ["beige"], "budget_max": 700, "ville": "Paris", "date_limite": "2026-03-31"}},
-{"id": "d3", "client": ["Je voudrais des chaussures habillées, taille 42, à Bordeaux pour vendredi.", "Finalement plutôt en marron."], "attendu": {"categorie": "chaussures", "couleurs": ["marron"], "taille": "42", "ville": "Bordeaux", "date_limite": "2026-03-13"}},
-{"id": "d4", "client": ["Une ceinture en 100 à Paris pour ce samedi, s'il vous plaît."], "attendu": {"categorie": "ceinture", "taille": "100", "ville": "Paris", "date_limite": "2026-03-14"}},
-{"id": "d5", "client": ["Un sac à Nice demain. J'aimerais du rouge, mais ce n'est pas indispensable. 1 500 euros maximum."], "attendu": {"categorie": "sac", "budget_max": 1500, "ville": "Nice", "date_limite": "2026-03-11"}}
-]

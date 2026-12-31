@@ -88,7 +88,7 @@ sequenceDiagram
 ## Questions probables en entretien
 
 **Pourquoi pas un RAG ?**
-Parce qu'un avis tient en entier dans la question. Un RAG sert quand il faut d'abord chercher dans beaucoup de documents : c'est le [projet 8](../p08_rag_securise/).
+Parce qu'un avis tient en entier dans la question. Un RAG sert quand il faut d'abord chercher dans beaucoup de documents : c'est le [projet 8](https://github.com/jotando/assistant-documentaire-securise).
 
 **La citation suffit-elle comme preuve ?**
 Non. Elle prouve que la phrase existe, pas qu'elle est bien comprise. Un montant de lot peut être pris pour le total. D'où la relecture du responsable.

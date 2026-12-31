@@ -4,7 +4,15 @@
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce dépôt le montre sur seize cas courts, exécutables et mesurés.
+Ce portfolio le montre sur seize cas courts, exécutables et mesurés.
+
+**Pour commencer, trois projets ont leur propre dépôt :**
+
+- **[Assistant documentaire sécurisé](https://github.com/jotando/assistant-documentaire-securise)** : du besoin au service sur Kubernetes, sans laisser fuir un document interdit (projets 8 et 9).
+- **[Agent de code sous contrôle](https://github.com/jotando/agent-code-ci)** : des critères de décision écrits avant l'essai (projet 11).
+- **[Conseiller en boutique](https://github.com/jotando/conseiller-boutique-ia)** : quatre architectures comparées sur les mêmes demandes (projet 14).
+
+Les autres sont ici.
 
 | | Famille d'IA | Problème | Département | Contexte |
 |---|---|---|---|---|
@@ -15,17 +23,17 @@ Ce dépôt le montre sur seize cas courts, exécutables et mesurés.
 | [5](p05_agent_litiges/) | IA agentique | Instruire les factures bloquées par le projet 1 | Comptabilité | Énergie |
 | [6](p06_harness_agents/) | Harness d'agents | Fiabiliser et gouverner une flotte d'agents | DSI | Banque du commerce |
 | [7](p07_passerelle_frugale/) | Passerelle IA | Envoyer chaque demande au bon modèle, sans laisser sortir les données sensibles | Production | Aéronautique |
-| [8](p08_rag_securise/) | RAG sécurisé | Répondre à partir des notices, sans révéler un document interdit | Maintenance | Électronique de défense |
-| [9](p09_prototype_service/) | Mise en service | Transformer l'assistant du projet 8 en service qui supporte les pannes et les mises à jour | DSI | Électronique de défense |
+| [8](https://github.com/jotando/assistant-documentaire-securise/tree/main/assistant_documentaire) | RAG sécurisé | Répondre à partir des notices, sans révéler un document interdit | Maintenance | Électronique de défense |
+| [9](https://github.com/jotando/assistant-documentaire-securise/tree/main/service_assistant) | Mise en service | Transformer l'assistant du projet 8 en service qui supporte les pannes et les mises à jour | DSI | Électronique de défense |
 | [10](p10_cartographie_si/) | Architecture d'entreprise | Tenir à jour la carte du système d'information et mesurer l'impact d'un changement | Architecture, DSI | Transport public |
-| [11](p11_agent_code_ci/) | Agent de code | Décider, avec des critères écrits d'avance, si un agent peut corriger nos tickets | Développement | Édition de logiciels |
+| [11](https://github.com/jotando/agent-code-ci) | Agent de code | Décider, avec des critères écrits d'avance, si un agent peut corriger nos tickets | Développement | Édition de logiciels |
 | [12](p12_suivi_modele/) | MLOps | Savoir quand remplacer un modèle en production | Sinistres | Assurance |
 | [13](p13_juge_agents/) | Évaluation d'agents | Vérifier le juge automatique avant de lui confier le travail d'autres agents | Analyse crédit | Banque d'investissement |
-| [14](p14_conseiller_boutique/) | Agent avec outils | Conseiller un client selon le catalogue, les stocks et les boutiques | Relation client | Luxe |
+| [14](https://github.com/jotando/conseiller-boutique-ia) | Agent avec outils | Conseiller un client selon le catalogue, les stocks et les boutiques | Relation client | Luxe |
 | [15](p15_avis_marques/) | Lecture d'avis et statistique | Décider quelle marque revoir, malgré des avis biaisés | Marketing | Grande consommation |
 | [16](p16_inference_partagee/) | Plateforme de modèles | Partager des serveurs de modèles entre services sans que l'un bloque les autres | DSI | Secteur public |
 
-Chaque projet contient une page `EXPLICATION.md`, qui part du besoin, décrit la solution avec des schémas, puis argumente les choix techniques.
+Les projets 8, 9, 11 et 14 se lancent depuis leur propre dépôt. Chaque projet contient une page `EXPLICATION.md`, qui part du besoin, décrit la solution avec des schémas, puis argumente les choix techniques.
 
 ## Voir la démarche pas à pas
 
@@ -67,7 +75,7 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 
 ## Lancer
 
-Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5, 6, 10, 11, 13 et 14 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf pour les commandes du premier groupe.
+Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5, 6, 10 et 13 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf pour les commandes du premier groupe.
 
 ```bash
 uv sync
@@ -77,8 +85,6 @@ uv run python -m p02_ml_prospects
 uv run python -m p03_dl_trajectoires
 uv run python -m p06_harness_agents panne
 uv run python -m p07_passerelle_frugale
-uv run python -m p08_rag_securise
-uv run pytest tests/test_p09.py        # déploiement local : voir le projet 9
 uv run python -m p10_cartographie_si
 uv run python -m p12_suivi_modele
 uv run python -m p15_avis_marques
@@ -89,9 +95,7 @@ uv run python -m p04_genai_appels_offres
 uv run python -m p05_agent_litiges
 uv run python -m p06_harness_agents comparer
 uv run python -m p10_cartographie_si lire
-uv run python -m p11_agent_code_ci
 uv run python -m p13_juge_agents
-uv run python -m p14_conseiller_boutique
 ```
 
 Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses modèles avec `uv run python -m commun.comparer`.

@@ -4,7 +4,3 @@ __pycache__/
 .env*
 !.env.example
 sorties/
-# Projet 9 : état Terraform (contient tout en clair), clés et accès locaux
-.terraform/
-*.tfstate*
-p09_prototype_service/local/

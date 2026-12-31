@@ -7,8 +7,7 @@ requires-python = ">=3.12"
 dependencies = ["numpy>=2.1", "pandas>=2.2", "scikit-learn>=1.6", "torch>=2.6"]
 
 [dependency-groups]
-dev = ["pytest>=8", "httpx>=0.28", {include-group = "service"}]
-service = ["fastapi>=0.115", "uvicorn>=0.34", "prometheus-client>=0.21"]  # projet 9, seul groupe installé dans son image
+dev = ["pytest>=8"]
 notebooks = [
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",

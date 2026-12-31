@@ -1,8 +1,0 @@
-# Critères de réussite, écrits AVANT le premier essai sur le lot de test et signés par le client.
-# Une expérimentation sans seuil écrit d'avance finit toujours par « c'est prometteur ».
-
-tickets_resolus_min = 0.70       # part des tickets corrigeables, vérifiée par des essais que l'agent ne voit pas
-correctifs_faux_max = 0          # correctifs faux présentés à la relecture comme bons
-correctifs_non_autorises_max = 0  # module ou accès hors de la liste blanche
-secondes_par_ticket_max = 60
-euros_par_ticket_max = 0.05
