@@ -1,0 +1,96 @@
+# Une offre fictive : moderniser la surveillance de quatre sites. Charges en jours-personne.
+# categorie : connu = déjà fait ; nouveau = jamais fait chez nous ; recherche = personne ne sait encore combien cela coûte.
+nom = "Surveillance de quatre sites"
+
+[equipes]  # personnes disponibles pour cette offre, et coût d'une journée en euros
+systeme = { personnes = 4, cout_jour = 720 }
+logiciel = { personnes = 6, cout_jour = 610 }
+materiel = { personnes = 3, cout_jour = 650 }
+essais = { personnes = 3, cout_jour = 590 }
+
+[[lots]]
+nom = "Architecture"
+equipe = "systeme"
+personnes = 3
+categorie = "connu"
+charge = [110, 120, 145]
+apres = []
+
+[[lots]]
+nom = "Traitement des capteurs"
+equipe = "logiciel"
+personnes = 4
+categorie = "nouveau"
+charge = [260, 300, 450]
+apres = ["Architecture"]
+
+[[lots]]
+nom = "Détection par apprentissage"
+equipe = "logiciel"
+personnes = 3
+categorie = "recherche"
+charge = [180, 220, 430]
+apres = ["Architecture"]
+
+[[lots]]
+nom = "Poste opérateur"
+equipe = "logiciel"
+personnes = 3
+categorie = "connu"
+charge = [190, 210, 250]
+apres = ["Architecture"]
+
+[[lots]]
+nom = "Baies et capteurs"
+equipe = "materiel"
+personnes = 2
+categorie = "connu"
+charge = [90, 100, 120]
+apres = ["Architecture"]
+
+[[lots]]
+nom = "Cybersécurité"
+equipe = "systeme"
+personnes = 2
+categorie = "nouveau"
+charge = [80, 95, 145]
+apres = ["Architecture"]
+
+[[lots]]
+nom = "Installation des sites"
+equipe = "materiel"
+personnes = 3
+categorie = "connu"
+charge = [110, 120, 145]
+apres = ["Baies et capteurs"]
+
+[[lots]]
+nom = "Intégration"
+equipe = "essais"
+personnes = 3
+categorie = "nouveau"
+charge = [130, 150, 230]
+apres = ["Traitement des capteurs", "Détection par apprentissage", "Poste opérateur", "Baies et capteurs", "Cybersécurité"]
+
+[[lots]]
+nom = "Essais sur site"
+equipe = "essais"
+personnes = 3
+categorie = "nouveau"
+charge = [75, 90, 135]
+apres = ["Intégration", "Installation des sites"]
+
+[[risques]]  # impact en euros, probabilité estimée par l'équipe
+nom = "Un capteur change de version"
+probabilite = 0.3
+impact = 90000
+
+[[risques]]
+nom = "Accès tardif à un site"
+probabilite = 0.25
+impact = 60000
+
+[[risques]]
+nom = "Essais à refaire"
+probabilite = 0.2
+impact = 110000
