@@ -1,10 +1,10 @@
-# Seize problèmes métier, des règles écrites à la flotte d'agents
+# Dix-huit problèmes métier, des règles écrites à la flotte d'agents
 
 [![tests](https://github.com/jotando/fde-ai-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/jotando/fde-ai-portfolio/actions)
 
 Je suis Johann Otando, Forward Deployed AI Engineer à Toulouse. Mon métier est de partir d'un problème de terrain et de choisir la solution **la plus simple qui le résout**. Parfois c'est un agent, parfois ce sont dix règles bien écrites.
 
-Ce portfolio le montre sur seize cas courts, exécutables et mesurés.
+Ce portfolio le montre sur dix-huit cas courts, exécutables et mesurés.
 
 **Pour commencer, trois projets ont leur propre dépôt :**
 
@@ -32,6 +32,8 @@ Les autres sont ici.
 | [14](https://github.com/jotando/conseiller-boutique-ia) | Agent avec outils | Conseiller un client selon le catalogue, les stocks et les boutiques | Relation client | Luxe |
 | [15](p15_avis_marques/) | Lecture d'avis et statistique | Décider quelle marque revoir, malgré des avis biaisés | Marketing | Grande consommation |
 | [16](p16_inference_partagee/) | Plateforme de modèles | Partager des serveurs de modèles entre services sans que l'un bloque les autres | DSI | Secteur public |
+| [17](p17_matrice_conformite/) | IA générative contrôlée | Vérifier qu'une réponse à appel d'offres tient chaque exigence, sans se contredire | Offres | Surveillance de sites |
+| [18](p18_devis_offre/) | Simulation et planification | Annoncer un coût et un délai que l'on pourra tenir | Offres, ingénierie | Surveillance de sites |
 
 Les projets 8, 9, 11 et 14 se lancent depuis leur propre dépôt. Chaque projet contient une page `EXPLICATION.md`, qui part du besoin, décrit la solution avec des schémas, puis argumente les choix techniques.
 
@@ -63,6 +65,8 @@ Trois notebooks montrent les essais, les graphiques et les erreurs qui ont mené
 - **La bonne architecture dépend du modèle.** Dans le projet 14, l'agent avec outils réussit 19 demandes sur 20 avec DeepSeek, mais 10 ou 11 avec Mistral. Pour ce dernier, une fiche remplie par le modèle et vérifiée par le code monte à 17.
 - **Bien lire des données biaisées ne suffit pas.** Dans le projet 15, une lecture parfaite des avis ne décide pas mieux que la moyenne des étoiles. Avec une correction statistique, on passe de 55 % à 78 % de bonnes décisions.
 - **Une règle de partage peut valoir plus que des serveurs.** Dans le projet 16, une simulation, six serveurs ne suffisent pas toujours avec une file unique, là où un seul suffit avec des priorités.
+- **Demander à un modèle de tout vérifier d'un coup est risqué.** Dans le projet 17, Mistral invente alors 17 ou 18 contradictions dans six dossiers. En découpant la question et en laissant le code comparer les nombres : aucune.
+- **Une simulation ne vaut que par son passé.** Dans le projet 18, celle qui croit les estimations tient 56 % des prix au lieu des 80 % promis. Un barème de trois coefficients tirés des projets terminés fait presque aussi bien qu'une simulation bien réglée.
 
 Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes et ne prédisent pas une performance en production.
 
@@ -75,7 +79,7 @@ Ces chiffres viennent de petits jeux synthétiques. Ils comparent des méthodes 
 
 ## Lancer
 
-Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5, 6, 10 et 13 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf pour les commandes du premier groupe.
+Il faut [uv](https://docs.astral.sh/uv/). Les projets 4, 5, 6, 10, 13 et 17 demandent en plus [Ollama](https://ollama.com/) ou une clé d'API, sauf pour les commandes du premier groupe.
 
 ```bash
 uv sync
@@ -89,6 +93,7 @@ uv run python -m p10_cartographie_si
 uv run python -m p12_suivi_modele
 uv run python -m p15_avis_marques
 uv run python -m p16_inference_partagee
+uv run python -m p18_devis_offre
 
 ollama pull qwen2.5-coder
 uv run python -m p04_genai_appels_offres
@@ -96,6 +101,7 @@ uv run python -m p05_agent_litiges
 uv run python -m p06_harness_agents comparer
 uv run python -m p10_cartographie_si lire
 uv run python -m p13_juge_agents
+uv run python -m p17_matrice_conformite
 ```
 
 Pour un autre fournisseur, copier `.env.example` en `.env`, puis comparer ses modèles avec `uv run python -m commun.comparer`.
